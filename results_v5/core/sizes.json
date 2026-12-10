@@ -1,0 +1,36 @@
+{
+ "ref_fp32": {
+  "model": "ref_fp32",
+  "params": 62024,
+  "deployed_params": 61800,
+  "int8_kB": 61.8,
+  "fp32_kB": 247.2,
+  "macs": 3937216,
+  "peak_act_B": 8064
+ },
+ "pruned": {
+  "model": "pruned",
+  "params": 32254,
+  "deployed_params": 32100,
+  "int8_kB": 32.1,
+  "fp32_kB": 128.4,
+  "macs": 1875816,
+  "peak_act_B": 5544,
+  "keep_fraction": 0.684,
+  "channels": [
+   22,
+   44,
+   88
+  ],
+  "rho": 0.316
+ },
+ "tiny": {
+  "model": "tiny32",
+  "params": 32424,
+  "deployed_params": 31928,
+  "int8_kB": 31.93,
+  "fp32_kB": 127.7,
+  "macs": 1008288,
+  "peak_act_B": 6048
+ }
+}

@@ -1,0 +1,595 @@
+[16:27:26] Device: cuda  torch 2.14.1+cu130  budget 32 kB  seeds [0, 1, 2, 3, 4]
+[16:27:29] === seed 0 ===
+[16:27:46] ref ep 01 loss 0.4076
+[16:28:01] ref ep 02 loss 0.2720
+[16:28:15] ref ep 03 loss 0.2446
+[16:28:29] ref ep 04 loss 0.2316
+[16:28:43] ref ep 05 loss 0.2181
+[16:28:58] ref ep 06 loss 0.2124
+[16:29:12] ref ep 07 loss 0.2052
+[16:29:26] ref ep 08 loss 0.2005
+[16:29:40] ref ep 09 loss 0.1961
+[16:29:55] ref ep 10 loss 0.1920
+[16:30:09] ref ep 11 loss 0.1871
+[16:30:23] ref ep 12 loss 0.1829
+[16:30:37] ref ep 13 loss 0.1821
+[16:30:52] ref ep 14 loss 0.1769
+[16:31:06] ref ep 15 loss 0.1754
+[16:31:20] ref ep 16 loss 0.1729
+[16:31:34] ref ep 17 loss 0.1709
+[16:31:48] ref ep 18 loss 0.1698
+[16:32:03] ref ep 19 loss 0.1665
+[16:32:17] ref ep 20 loss 0.1672
+[16:32:30] ref ep 21 loss 0.1643
+[16:32:45] ref ep 22 loss 0.1628
+[16:32:59] ref ep 23 loss 0.1624
+[16:33:13] ref ep 24 loss 0.1625
+[16:33:27] ref ep 25 loss 0.1624
+[16:33:40] ref ep 26 loss 0.1601
+[16:33:55] ref ep 27 loss 0.1601
+[16:34:09] ref ep 28 loss 0.1595
+[16:34:23] ref ep 29 loss 0.1593
+[16:34:36] ref ep 30 loss 0.1599
+[16:34:36] ref trained in 7.1 min
+[16:34:37]   ref_fp32       s0  acc 0.9165  Se_S 0.344 PPV_S 0.249  Se_V 0.936 PPV_V 0.856  Se_F 0.482  F1_S 0.289
+[16:34:39]   ref_ptq8       s0  acc 0.9173  Se_S 0.366 PPV_S 0.238  Se_V 0.926 PPV_V 0.885  Se_F 0.412  F1_S 0.288
+[16:34:58] ref-qat8 ep 01 loss 0.1654
+[16:35:17] ref-qat8 ep 02 loss 0.1612
+[16:35:36] ref-qat8 ep 03 loss 0.1612
+[16:35:55] ref-qat8 ep 04 loss 0.1587
+[16:36:14] ref-qat8 ep 05 loss 0.1581
+[16:36:15]   ref_qat8       s0  acc 0.9116  Se_S 0.358 PPV_S 0.237  Se_V 0.939 PPV_V 0.843  Se_F 0.474  F1_S 0.286
+[16:36:28] pruned-ft ep 01 loss 0.1936
+[16:36:42] pruned-ft ep 02 loss 0.1806
+[16:36:56] pruned-ft ep 03 loss 0.1750
+[16:37:10] pruned-ft ep 04 loss 0.1720
+[16:37:25] pruned-ft ep 05 loss 0.1687
+[16:37:39] pruned-ft ep 06 loss 0.1673
+[16:37:53] pruned-ft ep 07 loss 0.1639
+[16:38:07] pruned-ft ep 08 loss 0.1615
+[16:38:21] pruned-ft ep 09 loss 0.1604
+[16:38:35] pruned-ft ep 10 loss 0.1599
+[16:38:35]   pruned_fp32    s0  acc 0.9114  Se_S 0.347 PPV_S 0.230  Se_V 0.933 PPV_V 0.833  Se_F 0.448  F1_S 0.277
+[16:38:36]   pruned_int8    s0  acc 0.9147  Se_S 0.354 PPV_S 0.229  Se_V 0.925 PPV_V 0.870  Se_F 0.433  F1_S 0.278
+[16:38:51] distill ep 01 loss 0.3828
+[16:39:06] distill ep 02 loss 0.1635
+[16:39:21] distill ep 03 loss 0.1403
+[16:39:36] distill ep 04 loss 0.1294
+[16:39:51] distill ep 05 loss 0.1232
+[16:40:06] distill ep 06 loss 0.1181
+[16:40:21] distill ep 07 loss 0.1147
+[16:40:36] distill ep 08 loss 0.1121
+[16:40:51] distill ep 09 loss 0.1100
+[16:41:06] distill ep 10 loss 0.1073
+[16:41:21] distill ep 11 loss 0.1063
+[16:41:36] distill ep 12 loss 0.1039
+[16:41:51] distill ep 13 loss 0.1032
+[16:42:06] distill ep 14 loss 0.1019
+[16:42:21] distill ep 15 loss 0.1011
+[16:42:36] distill ep 16 loss 0.0996
+[16:42:51] distill ep 17 loss 0.0984
+[16:43:06] distill ep 18 loss 0.0983
+[16:43:21] distill ep 19 loss 0.0970
+[16:43:36] distill ep 20 loss 0.0957
+[16:43:51] distill ep 21 loss 0.0956
+[16:44:06] distill ep 22 loss 0.0951
+[16:44:21] distill ep 23 loss 0.0942
+[16:44:36] distill ep 24 loss 0.0946
+[16:44:51] distill ep 25 loss 0.0940
+[16:45:06] distill ep 26 loss 0.0935
+[16:45:21] distill ep 27 loss 0.0936
+[16:45:36] distill ep 28 loss 0.0934
+[16:45:51] distill ep 29 loss 0.0929
+[16:46:06] distill ep 30 loss 0.0928
+[16:46:07]   distill_fp32   s0  acc 0.9198  Se_S 0.362 PPV_S 0.256  Se_V 0.957 PPV_V 0.859  Se_F 0.448  F1_S 0.300
+[16:46:08]   distill_int8   s0  acc 0.9174  Se_S 0.370 PPV_S 0.222  Se_V 0.949 PPV_V 0.908  Se_F 0.348  F1_S 0.278
+[16:46:22] proposed ep 01 loss 0.3010
+[16:46:37] proposed ep 02 loss 0.2067
+[16:46:52] proposed ep 03 loss 0.1853
+[16:47:07] proposed ep 04 loss 0.1711
+[16:47:22] proposed ep 05 loss 0.1638
+[16:47:37] proposed ep 06 loss 0.1557
+[16:47:51] proposed ep 07 loss 0.1497
+[16:48:06] proposed ep 08 loss 0.1480
+[16:48:21] proposed ep 09 loss 0.1430
+[16:48:36] proposed ep 10 loss 0.1399
+[16:48:50] proposed ep 11 loss 0.1363
+[16:49:05] proposed ep 12 loss 0.1329
+[16:49:20] proposed ep 13 loss 0.1313
+[16:49:35] proposed ep 14 loss 0.1276
+[16:49:50] proposed ep 15 loss 0.1253
+[16:50:05] proposed ep 16 loss 0.1222
+[16:50:19] proposed ep 17 loss 0.1198
+[16:50:34] proposed ep 18 loss 0.1189
+[16:50:49] proposed ep 19 loss 0.1150
+[16:51:04] proposed ep 20 loss 0.1148
+[16:51:18] proposed ep 21 loss 0.1118
+[16:51:33] proposed ep 22 loss 0.1119
+[16:51:48] proposed ep 23 loss 0.1100
+[16:52:03] proposed ep 24 loss 0.1083
+[16:52:17] proposed ep 25 loss 0.1085
+[16:52:32] proposed ep 26 loss 0.1072
+[16:52:47] proposed ep 27 loss 0.1078
+[16:53:02] proposed ep 28 loss 0.1071
+[16:53:17] proposed ep 29 loss 0.1065
+[16:53:32] proposed ep 30 loss 0.1068
+[16:53:33]   proposed_fp32  s0  acc 0.9210  Se_S 0.263 PPV_S 0.234  Se_V 0.953 PPV_V 0.805  Se_F 0.497  F1_S 0.248
+[16:53:34]   proposed_int8  s0  acc 0.9223  Se_S 0.357 PPV_S 0.235  Se_V 0.933 PPV_V 0.913  Se_F 0.343  F1_S 0.284
+[16:53:34] === seed 1 ===
+[16:53:47] ref ep 01 loss 0.4525
+[16:54:02] ref ep 02 loss 0.2818
+[16:54:16] ref ep 03 loss 0.2470
+[16:54:30] ref ep 04 loss 0.2318
+[16:54:44] ref ep 05 loss 0.2220
+[16:54:58] ref ep 06 loss 0.2142
+[16:55:13] ref ep 07 loss 0.2080
+[16:55:27] ref ep 08 loss 0.2021
+[16:55:41] ref ep 09 loss 0.1981
+[16:55:55] ref ep 10 loss 0.1949
+[16:56:10] ref ep 11 loss 0.1914
+[16:56:24] ref ep 12 loss 0.1866
+[16:56:38] ref ep 13 loss 0.1840
+[16:56:53] ref ep 14 loss 0.1814
+[16:57:07] ref ep 15 loss 0.1787
+[16:57:21] ref ep 16 loss 0.1769
+[16:57:35] ref ep 17 loss 0.1750
+[16:57:49] ref ep 18 loss 0.1737
+[16:58:04] ref ep 19 loss 0.1717
+[16:58:18] ref ep 20 loss 0.1705
+[16:58:32] ref ep 21 loss 0.1682
+[16:58:46] ref ep 22 loss 0.1684
+[16:59:00] ref ep 23 loss 0.1665
+[16:59:14] ref ep 24 loss 0.1657
+[16:59:29] ref ep 25 loss 0.1641
+[16:59:43] ref ep 26 loss 0.1643
+[16:59:57] ref ep 27 loss 0.1627
+[17:00:11] ref ep 28 loss 0.1642
+[17:00:26] ref ep 29 loss 0.1638
+[17:00:40] ref ep 30 loss 0.1623
+[17:00:40] ref trained in 7.1 min
+[17:00:40]   ref_fp32       s1  acc 0.9314  Se_S 0.596 PPV_S 0.370  Se_V 0.953 PPV_V 0.878  Se_F 0.433  F1_S 0.457
+[17:00:41]   ref_ptq8       s1  acc 0.9270  Se_S 0.558 PPV_S 0.330  Se_V 0.955 PPV_V 0.891  Se_F 0.410  F1_S 0.415
+[17:01:00] ref-qat8 ep 01 loss 0.1684
+[17:01:19] ref-qat8 ep 02 loss 0.1658
+[17:01:38] ref-qat8 ep 03 loss 0.1646
+[17:01:57] ref-qat8 ep 04 loss 0.1626
+[17:02:16] ref-qat8 ep 05 loss 0.1621
+[17:02:17]   ref_qat8       s1  acc 0.9253  Se_S 0.541 PPV_S 0.325  Se_V 0.957 PPV_V 0.884  Se_F 0.430  F1_S 0.406
+[17:02:31] pruned-ft ep 01 loss 0.1930
+[17:02:45] pruned-ft ep 02 loss 0.1815
+[17:02:59] pruned-ft ep 03 loss 0.1760
+[17:03:13] pruned-ft ep 04 loss 0.1732
+[17:03:27] pruned-ft ep 05 loss 0.1707
+[17:03:41] pruned-ft ep 06 loss 0.1687
+[17:03:55] pruned-ft ep 07 loss 0.1656
+[17:04:09] pruned-ft ep 08 loss 0.1638
+[17:04:23] pruned-ft ep 09 loss 0.1620
+[17:04:37] pruned-ft ep 10 loss 0.1612
+[17:04:37]   pruned_fp32    s1  acc 0.9262  Se_S 0.532 PPV_S 0.326  Se_V 0.953 PPV_V 0.865  Se_F 0.407  F1_S 0.404
+[17:04:38]   pruned_int8    s1  acc 0.9257  Se_S 0.471 PPV_S 0.304  Se_V 0.954 PPV_V 0.881  Se_F 0.412  F1_S 0.369
+[17:04:53] distill ep 01 loss 0.3814
+[17:05:08] distill ep 02 loss 0.1660
+[17:05:23] distill ep 03 loss 0.1407
+[17:05:38] distill ep 04 loss 0.1302
+[17:05:53] distill ep 05 loss 0.1236
+[17:06:08] distill ep 06 loss 0.1194
+[17:06:23] distill ep 07 loss 0.1168
+[17:06:38] distill ep 08 loss 0.1135
+[17:06:53] distill ep 09 loss 0.1107
+[17:07:08] distill ep 10 loss 0.1089
+[17:07:23] distill ep 11 loss 0.1072
+[17:07:38] distill ep 12 loss 0.1049
+[17:07:53] distill ep 13 loss 0.1035
+[17:08:08] distill ep 14 loss 0.1023
+[17:08:23] distill ep 15 loss 0.1011
+[17:08:38] distill ep 16 loss 0.1002
+[17:08:53] distill ep 17 loss 0.0997
+[17:09:08] distill ep 18 loss 0.0985
+[17:09:23] distill ep 19 loss 0.0979
+[17:09:38] distill ep 20 loss 0.0970
+[17:09:53] distill ep 21 loss 0.0958
+[17:10:08] distill ep 22 loss 0.0962
+[17:10:23] distill ep 23 loss 0.0954
+[17:10:38] distill ep 24 loss 0.0949
+[17:10:53] distill ep 25 loss 0.0946
+[17:11:08] distill ep 26 loss 0.0941
+[17:11:23] distill ep 27 loss 0.0941
+[17:11:38] distill ep 28 loss 0.0938
+[17:11:53] distill ep 29 loss 0.0936
+[17:12:08] distill ep 30 loss 0.0937
+[17:12:09]   distill_fp32   s1  acc 0.9249  Se_S 0.466 PPV_S 0.299  Se_V 0.963 PPV_V 0.883  Se_F 0.425  F1_S 0.365
+[17:12:10]   distill_int8   s1  acc 0.9247  Se_S 0.407 PPV_S 0.264  Se_V 0.958 PPV_V 0.911  Se_F 0.363  F1_S 0.320
+[17:12:24] proposed ep 01 loss 0.3010
+[17:12:39] proposed ep 02 loss 0.2060
+[17:12:54] proposed ep 03 loss 0.1887
+[17:13:09] proposed ep 04 loss 0.1776
+[17:13:24] proposed ep 05 loss 0.1683
+[17:13:38] proposed ep 06 loss 0.1628
+[17:13:53] proposed ep 07 loss 0.1577
+[17:14:08] proposed ep 08 loss 0.1512
+[17:14:23] proposed ep 09 loss 0.1466
+[17:14:38] proposed ep 10 loss 0.1442
+[17:14:53] proposed ep 11 loss 0.1394
+[17:15:07] proposed ep 12 loss 0.1356
+[17:15:22] proposed ep 13 loss 0.1317
+[17:15:37] proposed ep 14 loss 0.1288
+[17:15:52] proposed ep 15 loss 0.1258
+[17:16:06] proposed ep 16 loss 0.1254
+[17:16:21] proposed ep 17 loss 0.1229
+[17:16:36] proposed ep 18 loss 0.1192
+[17:16:51] proposed ep 19 loss 0.1191
+[17:17:05] proposed ep 20 loss 0.1160
+[17:17:20] proposed ep 21 loss 0.1143
+[17:17:35] proposed ep 22 loss 0.1136
+[17:17:50] proposed ep 23 loss 0.1115
+[17:18:04] proposed ep 24 loss 0.1104
+[17:18:19] proposed ep 25 loss 0.1102
+[17:18:34] proposed ep 26 loss 0.1086
+[17:18:49] proposed ep 27 loss 0.1091
+[17:19:04] proposed ep 28 loss 0.1078
+[17:19:19] proposed ep 29 loss 0.1073
+[17:19:33] proposed ep 30 loss 0.1069
+[17:19:34]   proposed_fp32  s1  acc 0.9344  Se_S 0.392 PPV_S 0.371  Se_V 0.976 PPV_V 0.833  Se_F 0.397  F1_S 0.381
+[17:19:35]   proposed_int8  s1  acc 0.9278  Se_S 0.338 PPV_S 0.249  Se_V 0.961 PPV_V 0.922  Se_F 0.291  F1_S 0.287
+[17:19:35] === seed 2 ===
+[17:19:49] ref ep 01 loss 0.3934
+[17:20:03] ref ep 02 loss 0.2611
+[17:20:17] ref ep 03 loss 0.2387
+[17:20:32] ref ep 04 loss 0.2267
+[17:20:46] ref ep 05 loss 0.2173
+[17:21:00] ref ep 06 loss 0.2107
+[17:21:15] ref ep 07 loss 0.2041
+[17:21:29] ref ep 08 loss 0.1994
+[17:21:43] ref ep 09 loss 0.1940
+[17:21:57] ref ep 10 loss 0.1881
+[17:22:11] ref ep 11 loss 0.1851
+[17:22:26] ref ep 12 loss 0.1806
+[17:22:40] ref ep 13 loss 0.1792
+[17:22:54] ref ep 14 loss 0.1740
+[17:23:09] ref ep 15 loss 0.1728
+[17:23:23] ref ep 16 loss 0.1704
+[17:23:37] ref ep 17 loss 0.1694
+[17:23:51] ref ep 18 loss 0.1663
+[17:24:05] ref ep 19 loss 0.1651
+[17:24:19] ref ep 20 loss 0.1644
+[17:24:34] ref ep 21 loss 0.1633
+[17:24:48] ref ep 22 loss 0.1615
+[17:25:02] ref ep 23 loss 0.1604
+[17:25:16] ref ep 24 loss 0.1583
+[17:25:31] ref ep 25 loss 0.1591
+[17:25:46] ref ep 26 loss 0.1590
+[17:26:02] ref ep 27 loss 0.1587
+[17:26:16] ref ep 28 loss 0.1573
+[17:26:30] ref ep 29 loss 0.1564
+[17:26:45] ref ep 30 loss 0.1584
+[17:26:45] ref trained in 7.2 min
+[17:26:45]   ref_fp32       s2  acc 0.9164  Se_S 0.329 PPV_S 0.244  Se_V 0.942 PPV_V 0.845  Se_F 0.490  F1_S 0.280
+[17:26:46]   ref_ptq8       s2  acc 0.9117  Se_S 0.361 PPV_S 0.227  Se_V 0.948 PPV_V 0.850  Se_F 0.485  F1_S 0.279
+[17:27:05] ref-qat8 ep 01 loss 0.1629
+[17:27:24] ref-qat8 ep 02 loss 0.1601
+[17:27:43] ref-qat8 ep 03 loss 0.1583
+[17:28:02] ref-qat8 ep 04 loss 0.1584
+[17:28:21] ref-qat8 ep 05 loss 0.1583
+[17:28:22]   ref_qat8       s2  acc 0.9120  Se_S 0.331 PPV_S 0.227  Se_V 0.943 PPV_V 0.848  Se_F 0.485  F1_S 0.269
+[17:28:35] pruned-ft ep 01 loss 0.1843
+[17:28:49] pruned-ft ep 02 loss 0.1766
+[17:29:03] pruned-ft ep 03 loss 0.1723
+[17:29:17] pruned-ft ep 04 loss 0.1690
+[17:29:31] pruned-ft ep 05 loss 0.1661
+[17:29:45] pruned-ft ep 06 loss 0.1637
+[17:29:59] pruned-ft ep 07 loss 0.1618
+[17:30:13] pruned-ft ep 08 loss 0.1592
+[17:30:27] pruned-ft ep 09 loss 0.1575
+[17:30:41] pruned-ft ep 10 loss 0.1581
+[17:30:42]   pruned_fp32    s2  acc 0.9125  Se_S 0.307 PPV_S 0.217  Se_V 0.938 PPV_V 0.837  Se_F 0.464  F1_S 0.254
+[17:30:43]   pruned_int8    s2  acc 0.9097  Se_S 0.357 PPV_S 0.228  Se_V 0.944 PPV_V 0.840  Se_F 0.490  F1_S 0.278
+[17:30:57] distill ep 01 loss 0.4074
+[17:31:12] distill ep 02 loss 0.1684
+[17:31:27] distill ep 03 loss 0.1429
+[17:31:42] distill ep 04 loss 0.1303
+[17:31:57] distill ep 05 loss 0.1221
+[17:32:12] distill ep 06 loss 0.1178
+[17:32:27] distill ep 07 loss 0.1140
+[17:32:42] distill ep 08 loss 0.1109
+[17:32:57] distill ep 09 loss 0.1091
+[17:33:12] distill ep 10 loss 0.1068
+[17:33:27] distill ep 11 loss 0.1050
+[17:33:42] distill ep 12 loss 0.1033
+[17:33:57] distill ep 13 loss 0.1016
+[17:34:12] distill ep 14 loss 0.1001
+[17:34:27] distill ep 15 loss 0.0994
+[17:34:42] distill ep 16 loss 0.0983
+[17:34:57] distill ep 17 loss 0.0975
+[17:35:13] distill ep 18 loss 0.0965
+[17:35:28] distill ep 19 loss 0.0956
+[17:35:43] distill ep 20 loss 0.0953
+[17:35:58] distill ep 21 loss 0.0944
+[17:36:13] distill ep 22 loss 0.0942
+[17:36:28] distill ep 23 loss 0.0936
+[17:36:43] distill ep 24 loss 0.0932
+[17:36:58] distill ep 25 loss 0.0925
+[17:37:13] distill ep 26 loss 0.0920
+[17:37:28] distill ep 27 loss 0.0920
+[17:37:43] distill ep 28 loss 0.0915
+[17:37:58] distill ep 29 loss 0.0917
+[17:38:13] distill ep 30 loss 0.0918
+[17:38:14]   distill_fp32   s2  acc 0.9197  Se_S 0.443 PPV_S 0.283  Se_V 0.953 PPV_V 0.862  Se_F 0.454  F1_S 0.345
+[17:38:15]   distill_int8   s2  acc 0.9244  Se_S 0.452 PPV_S 0.280  Se_V 0.951 PPV_V 0.896  Se_F 0.392  F1_S 0.346
+[17:38:29] proposed ep 01 loss 0.3089
+[17:38:44] proposed ep 02 loss 0.2122
+[17:38:59] proposed ep 03 loss 0.1925
+[17:39:14] proposed ep 04 loss 0.1796
+[17:39:29] proposed ep 05 loss 0.1714
+[17:39:43] proposed ep 06 loss 0.1652
+[17:39:58] proposed ep 07 loss 0.1584
+[17:40:13] proposed ep 08 loss 0.1530
+[17:40:28] proposed ep 09 loss 0.1513
+[17:40:43] proposed ep 10 loss 0.1447
+[17:40:57] proposed ep 11 loss 0.1424
+[17:41:12] proposed ep 12 loss 0.1396
+[17:41:27] proposed ep 13 loss 0.1347
+[17:41:42] proposed ep 14 loss 0.1312
+[17:41:57] proposed ep 15 loss 0.1283
+[17:42:11] proposed ep 16 loss 0.1273
+[17:42:26] proposed ep 17 loss 0.1222
+[17:42:41] proposed ep 18 loss 0.1216
+[17:42:56] proposed ep 19 loss 0.1191
+[17:43:10] proposed ep 20 loss 0.1178
+[17:43:25] proposed ep 21 loss 0.1175
+[17:43:40] proposed ep 22 loss 0.1154
+[17:43:55] proposed ep 23 loss 0.1148
+[17:44:09] proposed ep 24 loss 0.1124
+[17:44:24] proposed ep 25 loss 0.1116
+[17:44:39] proposed ep 26 loss 0.1109
+[17:44:54] proposed ep 27 loss 0.1101
+[17:45:09] proposed ep 28 loss 0.1093
+[17:45:23] proposed ep 29 loss 0.1104
+[17:45:38] proposed ep 30 loss 0.1101
+[17:45:39]   proposed_fp32  s2  acc 0.9287  Se_S 0.341 PPV_S 0.284  Se_V 0.959 PPV_V 0.884  Se_F 0.405  F1_S 0.310
+[17:45:40]   proposed_int8  s2  acc 0.9310  Se_S 0.345 PPV_S 0.280  Se_V 0.959 PPV_V 0.898  Se_F 0.271  F1_S 0.309
+[17:45:40] === seed 3 ===
+[17:45:54] ref ep 01 loss 0.4380
+[17:46:08] ref ep 02 loss 0.2764
+[17:46:22] ref ep 03 loss 0.2475
+[17:46:36] ref ep 04 loss 0.2315
+[17:46:50] ref ep 05 loss 0.2209
+[17:47:05] ref ep 06 loss 0.2129
+[17:47:19] ref ep 07 loss 0.2091
+[17:47:33] ref ep 08 loss 0.2029
+[17:47:47] ref ep 09 loss 0.1979
+[17:48:01] ref ep 10 loss 0.1948
+[17:48:15] ref ep 11 loss 0.1922
+[17:48:29] ref ep 12 loss 0.1883
+[17:48:43] ref ep 13 loss 0.1847
+[17:48:58] ref ep 14 loss 0.1816
+[17:49:12] ref ep 15 loss 0.1818
+[17:49:26] ref ep 16 loss 0.1781
+[17:49:40] ref ep 17 loss 0.1770
+[17:49:54] ref ep 18 loss 0.1742
+[17:50:08] ref ep 19 loss 0.1733
+[17:50:23] ref ep 20 loss 0.1717
+[17:50:37] ref ep 21 loss 0.1698
+[17:50:51] ref ep 22 loss 0.1689
+[17:51:05] ref ep 23 loss 0.1687
+[17:51:20] ref ep 24 loss 0.1666
+[17:51:34] ref ep 25 loss 0.1667
+[17:51:48] ref ep 26 loss 0.1671
+[17:52:02] ref ep 27 loss 0.1653
+[17:52:16] ref ep 28 loss 0.1646
+[17:52:30] ref ep 29 loss 0.1662
+[17:52:44] ref ep 30 loss 0.1650
+[17:52:44] ref trained in 7.1 min
+[17:52:45]   ref_fp32       s3  acc 0.9157  Se_S 0.371 PPV_S 0.235  Se_V 0.931 PPV_V 0.895  Se_F 0.487  F1_S 0.288
+[17:52:46]   ref_ptq8       s3  acc 0.9185  Se_S 0.381 PPV_S 0.239  Se_V 0.931 PPV_V 0.901  Se_F 0.461  F1_S 0.294
+[17:53:05] ref-qat8 ep 01 loss 0.1697
+[17:53:24] ref-qat8 ep 02 loss 0.1684
+[17:53:43] ref-qat8 ep 03 loss 0.1642
+[17:54:02] ref-qat8 ep 04 loss 0.1644
+[17:54:21] ref-qat8 ep 05 loss 0.1642
+[17:54:22]   ref_qat8       s3  acc 0.9148  Se_S 0.379 PPV_S 0.238  Se_V 0.940 PPV_V 0.875  Se_F 0.485  F1_S 0.292
+[17:54:35] pruned-ft ep 01 loss 0.1952
+[17:54:49] pruned-ft ep 02 loss 0.1834
+[17:55:03] pruned-ft ep 03 loss 0.1787
+[17:55:17] pruned-ft ep 04 loss 0.1751
+[17:55:31] pruned-ft ep 05 loss 0.1724
+[17:55:45] pruned-ft ep 06 loss 0.1698
+[17:55:59] pruned-ft ep 07 loss 0.1688
+[17:56:13] pruned-ft ep 08 loss 0.1655
+[17:56:27] pruned-ft ep 09 loss 0.1664
+[17:56:41] pruned-ft ep 10 loss 0.1646
+[17:56:42]   pruned_fp32    s3  acc 0.9164  Se_S 0.363 PPV_S 0.246  Se_V 0.940 PPV_V 0.860  Se_F 0.472  F1_S 0.293
+[17:56:43]   pruned_int8    s3  acc 0.9194  Se_S 0.378 PPV_S 0.254  Se_V 0.938 PPV_V 0.876  Se_F 0.446  F1_S 0.304
+[17:56:58] distill ep 01 loss 0.3904
+[17:57:13] distill ep 02 loss 0.1573
+[17:57:28] distill ep 03 loss 0.1360
+[17:57:43] distill ep 04 loss 0.1256
+[17:57:58] distill ep 05 loss 0.1205
+[17:58:13] distill ep 06 loss 0.1159
+[17:58:28] distill ep 07 loss 0.1133
+[17:58:43] distill ep 08 loss 0.1092
+[17:58:58] distill ep 09 loss 0.1076
+[17:59:13] distill ep 10 loss 0.1057
+[17:59:28] distill ep 11 loss 0.1041
+[17:59:43] distill ep 12 loss 0.1026
+[17:59:58] distill ep 13 loss 0.1009
+[18:00:13] distill ep 14 loss 0.0997
+[18:00:28] distill ep 15 loss 0.0987
+[18:00:43] distill ep 16 loss 0.0977
+[18:00:58] distill ep 17 loss 0.0965
+[18:01:13] distill ep 18 loss 0.0961
+[18:01:28] distill ep 19 loss 0.0954
+[18:01:43] distill ep 20 loss 0.0945
+[18:01:58] distill ep 21 loss 0.0936
+[18:02:13] distill ep 22 loss 0.0934
+[18:02:28] distill ep 23 loss 0.0931
+[18:02:43] distill ep 24 loss 0.0925
+[18:02:58] distill ep 25 loss 0.0922
+[18:03:13] distill ep 26 loss 0.0913
+[18:03:28] distill ep 27 loss 0.0917
+[18:03:43] distill ep 28 loss 0.0912
+[18:03:58] distill ep 29 loss 0.0918
+[18:04:13] distill ep 30 loss 0.0909
+[18:04:14]   distill_fp32   s3  acc 0.9178  Se_S 0.352 PPV_S 0.224  Se_V 0.950 PPV_V 0.906  Se_F 0.482  F1_S 0.274
+[18:04:15]   distill_int8   s3  acc 0.9184  Se_S 0.283 PPV_S 0.191  Se_V 0.944 PPV_V 0.929  Se_F 0.461  F1_S 0.228
+[18:04:29] proposed ep 01 loss 0.3016
+[18:04:44] proposed ep 02 loss 0.2081
+[18:04:59] proposed ep 03 loss 0.1869
+[18:05:14] proposed ep 04 loss 0.1742
+[18:05:29] proposed ep 05 loss 0.1645
+[18:05:44] proposed ep 06 loss 0.1577
+[18:05:58] proposed ep 07 loss 0.1498
+[18:06:13] proposed ep 08 loss 0.1469
+[18:06:28] proposed ep 09 loss 0.1434
+[18:06:43] proposed ep 10 loss 0.1401
+[18:06:58] proposed ep 11 loss 0.1358
+[18:07:13] proposed ep 12 loss 0.1334
+[18:07:28] proposed ep 13 loss 0.1302
+[18:07:42] proposed ep 14 loss 0.1280
+[18:07:57] proposed ep 15 loss 0.1250
+[18:08:12] proposed ep 16 loss 0.1231
+[18:08:27] proposed ep 17 loss 0.1207
+[18:08:42] proposed ep 18 loss 0.1193
+[18:08:57] proposed ep 19 loss 0.1177
+[18:09:11] proposed ep 20 loss 0.1153
+[18:09:26] proposed ep 21 loss 0.1129
+[18:09:41] proposed ep 22 loss 0.1117
+[18:09:55] proposed ep 23 loss 0.1116
+[18:10:10] proposed ep 24 loss 0.1101
+[18:10:25] proposed ep 25 loss 0.1097
+[18:10:40] proposed ep 26 loss 0.1090
+[18:10:56] proposed ep 27 loss 0.1088
+[18:11:13] proposed ep 28 loss 0.1082
+[18:11:30] proposed ep 29 loss 0.1081
+[18:11:47] proposed ep 30 loss 0.1064
+[18:11:48]   proposed_fp32  s3  acc 0.9245  Se_S 0.380 PPV_S 0.300  Se_V 0.946 PPV_V 0.810  Se_F 0.510  F1_S 0.336
+[18:11:49]   proposed_int8  s3  acc 0.9312  Se_S 0.355 PPV_S 0.277  Se_V 0.932 PPV_V 0.923  Se_F 0.485  F1_S 0.311
+[18:11:49] === seed 4 ===
+[18:12:03] ref ep 01 loss 0.4032
+[18:12:18] ref ep 02 loss 0.2659
+[18:12:33] ref ep 03 loss 0.2418
+[18:12:48] ref ep 04 loss 0.2281
+[18:13:02] ref ep 05 loss 0.2186
+[18:13:17] ref ep 06 loss 0.2118
+[18:13:31] ref ep 07 loss 0.2052
+[18:13:46] ref ep 08 loss 0.2014
+[18:14:00] ref ep 09 loss 0.1976
+[18:14:14] ref ep 10 loss 0.1927
+[18:14:28] ref ep 11 loss 0.1903
+[18:14:42] ref ep 12 loss 0.1860
+[18:14:56] ref ep 13 loss 0.1828
+[18:15:10] ref ep 14 loss 0.1814
+[18:15:24] ref ep 15 loss 0.1780
+[18:15:39] ref ep 16 loss 0.1768
+[18:15:53] ref ep 17 loss 0.1733
+[18:16:07] ref ep 18 loss 0.1723
+[18:16:21] ref ep 19 loss 0.1723
+[18:16:35] ref ep 20 loss 0.1698
+[18:16:50] ref ep 21 loss 0.1697
+[18:17:04] ref ep 22 loss 0.1668
+[18:17:18] ref ep 23 loss 0.1654
+[18:17:32] ref ep 24 loss 0.1649
+[18:17:46] ref ep 25 loss 0.1635
+[18:18:00] ref ep 26 loss 0.1634
+[18:18:14] ref ep 27 loss 0.1629
+[18:18:29] ref ep 28 loss 0.1627
+[18:18:43] ref ep 29 loss 0.1629
+[18:18:57] ref ep 30 loss 0.1642
+[18:18:57] ref trained in 7.1 min
+[18:18:58]   ref_fp32       s4  acc 0.9111  Se_S 0.352 PPV_S 0.213  Se_V 0.956 PPV_V 0.891  Se_F 0.487  F1_S 0.266
+[18:18:59]   ref_ptq8       s4  acc 0.9158  Se_S 0.396 PPV_S 0.230  Se_V 0.944 PPV_V 0.910  Se_F 0.441  F1_S 0.291
+[18:19:18] ref-qat8 ep 01 loss 0.1686
+[18:19:37] ref-qat8 ep 02 loss 0.1655
+[18:19:56] ref-qat8 ep 03 loss 0.1632
+[18:20:15] ref-qat8 ep 04 loss 0.1617
+[18:20:34] ref-qat8 ep 05 loss 0.1619
+[18:20:35]   ref_qat8       s4  acc 0.9130  Se_S 0.388 PPV_S 0.228  Se_V 0.956 PPV_V 0.881  Se_F 0.466  F1_S 0.288
+[18:20:48] pruned-ft ep 01 loss 0.1912
+[18:21:03] pruned-ft ep 02 loss 0.1804
+[18:21:17] pruned-ft ep 03 loss 0.1772
+[18:21:31] pruned-ft ep 04 loss 0.1739
+[18:21:45] pruned-ft ep 05 loss 0.1703
+[18:21:59] pruned-ft ep 06 loss 0.1683
+[18:22:13] pruned-ft ep 07 loss 0.1650
+[18:22:27] pruned-ft ep 08 loss 0.1621
+[18:22:41] pruned-ft ep 09 loss 0.1620
+[18:22:55] pruned-ft ep 10 loss 0.1630
+[18:22:55]   pruned_fp32    s4  acc 0.9123  Se_S 0.366 PPV_S 0.215  Se_V 0.945 PPV_V 0.898  Se_F 0.477  F1_S 0.271
+[18:22:56]   pruned_int8    s4  acc 0.9129  Se_S 0.403 PPV_S 0.223  Se_V 0.937 PPV_V 0.901  Se_F 0.454  F1_S 0.287
+[18:23:11] distill ep 01 loss 0.3854
+[18:23:26] distill ep 02 loss 0.1673
+[18:23:41] distill ep 03 loss 0.1434
+[18:23:56] distill ep 04 loss 0.1318
+[18:24:11] distill ep 05 loss 0.1243
+[18:24:26] distill ep 06 loss 0.1184
+[18:24:41] distill ep 07 loss 0.1151
+[18:24:56] distill ep 08 loss 0.1118
+[18:25:11] distill ep 09 loss 0.1094
+[18:25:26] distill ep 10 loss 0.1064
+[18:25:41] distill ep 11 loss 0.1048
+[18:25:56] distill ep 12 loss 0.1033
+[18:26:11] distill ep 13 loss 0.1017
+[18:26:26] distill ep 14 loss 0.1010
+[18:26:41] distill ep 15 loss 0.0999
+[18:26:56] distill ep 16 loss 0.0986
+[18:27:11] distill ep 17 loss 0.0975
+[18:27:26] distill ep 18 loss 0.0965
+[18:27:42] distill ep 19 loss 0.0960
+[18:27:56] distill ep 20 loss 0.0953
+[18:28:11] distill ep 21 loss 0.0945
+[18:28:26] distill ep 22 loss 0.0938
+[18:28:42] distill ep 23 loss 0.0936
+[18:28:57] distill ep 24 loss 0.0930
+[18:29:12] distill ep 25 loss 0.0926
+[18:29:27] distill ep 26 loss 0.0924
+[18:29:42] distill ep 27 loss 0.0921
+[18:29:57] distill ep 28 loss 0.0917
+[18:30:12] distill ep 29 loss 0.0918
+[18:30:27] distill ep 30 loss 0.0915
+[18:30:27]   distill_fp32   s4  acc 0.9216  Se_S 0.534 PPV_S 0.299  Se_V 0.955 PPV_V 0.883  Se_F 0.497  F1_S 0.383
+[18:30:29]   distill_int8   s4  acc 0.9233  Se_S 0.531 PPV_S 0.308  Se_V 0.952 PPV_V 0.889  Se_F 0.472  F1_S 0.389
+[18:30:43] proposed ep 01 loss 0.3025
+[18:30:58] proposed ep 02 loss 0.2063
+[18:31:13] proposed ep 03 loss 0.1872
+[18:31:27] proposed ep 04 loss 0.1741
+[18:31:42] proposed ep 05 loss 0.1654
+[18:31:57] proposed ep 06 loss 0.1591
+[18:32:12] proposed ep 07 loss 0.1537
+[18:32:26] proposed ep 08 loss 0.1485
+[18:32:41] proposed ep 09 loss 0.1444
+[18:32:56] proposed ep 10 loss 0.1407
+[18:33:11] proposed ep 11 loss 0.1384
+[18:33:26] proposed ep 12 loss 0.1348
+[18:33:40] proposed ep 13 loss 0.1315
+[18:33:55] proposed ep 14 loss 0.1301
+[18:34:10] proposed ep 15 loss 0.1271
+[18:34:25] proposed ep 16 loss 0.1245
+[18:34:39] proposed ep 17 loss 0.1234
+[18:34:54] proposed ep 18 loss 0.1196
+[18:35:09] proposed ep 19 loss 0.1175
+[18:35:24] proposed ep 20 loss 0.1164
+[18:35:38] proposed ep 21 loss 0.1146
+[18:35:53] proposed ep 22 loss 0.1137
+[18:36:08] proposed ep 23 loss 0.1127
+[18:36:22] proposed ep 24 loss 0.1108
+[18:36:37] proposed ep 25 loss 0.1103
+[18:36:52] proposed ep 26 loss 0.1096
+[18:37:07] proposed ep 27 loss 0.1085
+[18:37:21] proposed ep 28 loss 0.1078
+[18:37:36] proposed ep 29 loss 0.1075
+[18:37:51] proposed ep 30 loss 0.1075
+[18:37:52]   proposed_fp32  s4  acc 0.9260  Se_S 0.395 PPV_S 0.315  Se_V 0.962 PPV_V 0.815  Se_F 0.474  F1_S 0.351
+[18:37:53]   proposed_int8  s4  acc 0.9262  Se_S 0.411 PPV_S 0.274  Se_V 0.952 PPV_V 0.906  Se_F 0.415  F1_S 0.329
+[18:37:53] done. summary -> <repo folder>\results_v5\core\summary.csv
+[18:37:53] 
+                acc        Se_S       PPV_S        F1_S        Se_V       PPV_V        F1_V        Se_F       macroF1_SV      
+               mean   std  mean   std  mean   std  mean   std  mean   std  mean   std  mean   std  mean   std       mean   std
+model                                                                                                                         
+ref_fp32      0.918 0.008 0.398 0.112 0.262 0.062 0.316 0.079 0.944 0.011 0.873 0.022 0.907 0.014 0.476 0.024      0.611 0.042
+ref_ptq8      0.918 0.006 0.412 0.082 0.253 0.044 0.313 0.057 0.941 0.012 0.887 0.023 0.913 0.012 0.442 0.032      0.613 0.032
+ref_qat8      0.915 0.006 0.399 0.082 0.251 0.042 0.308 0.056 0.947 0.009 0.866 0.019 0.905 0.014 0.468 0.022      0.606 0.033
+pruned_fp32   0.916 0.006 0.383 0.086 0.247 0.046 0.300 0.060 0.942 0.008 0.859 0.026 0.898 0.017 0.454 0.028      0.599 0.034
+pruned_int8   0.916 0.006 0.392 0.048 0.247 0.034 0.303 0.038 0.940 0.011 0.874 0.022 0.905 0.013 0.447 0.029      0.604 0.023
+distill_fp32  0.921 0.003 0.431 0.076 0.272 0.032 0.333 0.045 0.956 0.005 0.879 0.019 0.916 0.010 0.461 0.029      0.624 0.023
+distill_int8  0.922 0.003 0.408 0.092 0.253 0.046 0.312 0.062 0.951 0.005 0.907 0.015 0.928 0.007 0.407 0.056      0.620 0.028
+proposed_fp32 0.927 0.005 0.354 0.055 0.301 0.050 0.325 0.050 0.959 0.011 0.830 0.032 0.890 0.020 0.457 0.053      0.607 0.029
+proposed_int8 0.928 0.004 0.361 0.029 0.263 0.020 0.304 0.019 0.947 0.014 0.913 0.011 0.930 0.007 0.361 0.089      0.617 0.009

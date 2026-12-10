@@ -1,0 +1,116 @@
+svdb ref_fp32       s0 acc 0.896 Se_S 0.428 PPV_S 0.571 Se_V 0.781 F1_S 0.489
+svdb ref_ptq8       s0 acc 0.897 Se_S 0.394 PPV_S 0.589 Se_V 0.778 F1_S 0.472
+svdb ref_qat8       s0 acc 0.900 Se_S 0.418 PPV_S 0.579 Se_V 0.775 F1_S 0.485
+svdb pruned_fp32    s0 acc 0.903 Se_S 0.394 PPV_S 0.583 Se_V 0.776 F1_S 0.470
+svdb pruned_int8    s0 acc 0.907 Se_S 0.382 PPV_S 0.591 Se_V 0.765 F1_S 0.464
+svdb distill_fp32   s0 acc 0.907 Se_S 0.400 PPV_S 0.600 Se_V 0.807 F1_S 0.480
+svdb distill_int8   s0 acc 0.918 Se_S 0.404 PPV_S 0.601 Se_V 0.771 F1_S 0.483
+svdb proposed_fp32  s0 acc 0.906 Se_S 0.376 PPV_S 0.579 Se_V 0.807 F1_S 0.456
+svdb proposed_int8  s0 acc 0.913 Se_S 0.363 PPV_S 0.587 Se_V 0.793 F1_S 0.449
+svdb ref_fp32       s1 acc 0.901 Se_S 0.442 PPV_S 0.516 Se_V 0.774 F1_S 0.476
+svdb ref_ptq8       s1 acc 0.902 Se_S 0.435 PPV_S 0.520 Se_V 0.775 F1_S 0.474
+svdb ref_qat8       s1 acc 0.903 Se_S 0.438 PPV_S 0.524 Se_V 0.766 F1_S 0.477
+svdb pruned_fp32    s1 acc 0.906 Se_S 0.435 PPV_S 0.519 Se_V 0.786 F1_S 0.473
+svdb pruned_int8    s1 acc 0.908 Se_S 0.427 PPV_S 0.530 Se_V 0.786 F1_S 0.473
+svdb distill_fp32   s1 acc 0.909 Se_S 0.408 PPV_S 0.566 Se_V 0.815 F1_S 0.474
+svdb distill_int8   s1 acc 0.917 Se_S 0.422 PPV_S 0.569 Se_V 0.795 F1_S 0.485
+svdb proposed_fp32  s1 acc 0.909 Se_S 0.398 PPV_S 0.575 Se_V 0.795 F1_S 0.470
+svdb proposed_int8  s1 acc 0.920 Se_S 0.421 PPV_S 0.577 Se_V 0.761 F1_S 0.487
+svdb ref_fp32       s2 acc 0.911 Se_S 0.476 PPV_S 0.576 Se_V 0.794 F1_S 0.521
+svdb ref_ptq8       s2 acc 0.910 Se_S 0.428 PPV_S 0.591 Se_V 0.784 F1_S 0.496
+svdb ref_qat8       s2 acc 0.908 Se_S 0.449 PPV_S 0.588 Se_V 0.805 F1_S 0.509
+svdb pruned_fp32    s2 acc 0.908 Se_S 0.461 PPV_S 0.584 Se_V 0.800 F1_S 0.515
+svdb pruned_int8    s2 acc 0.904 Se_S 0.421 PPV_S 0.590 Se_V 0.797 F1_S 0.491
+svdb distill_fp32   s2 acc 0.914 Se_S 0.422 PPV_S 0.616 Se_V 0.824 F1_S 0.501
+svdb distill_int8   s2 acc 0.917 Se_S 0.373 PPV_S 0.640 Se_V 0.817 F1_S 0.471
+svdb proposed_fp32  s2 acc 0.904 Se_S 0.411 PPV_S 0.562 Se_V 0.797 F1_S 0.475
+svdb proposed_int8  s2 acc 0.918 Se_S 0.407 PPV_S 0.576 Se_V 0.766 F1_S 0.477
+svdb ref_fp32       s3 acc 0.906 Se_S 0.414 PPV_S 0.558 Se_V 0.773 F1_S 0.475
+svdb ref_ptq8       s3 acc 0.908 Se_S 0.368 PPV_S 0.570 Se_V 0.763 F1_S 0.447
+svdb ref_qat8       s3 acc 0.908 Se_S 0.395 PPV_S 0.572 Se_V 0.784 F1_S 0.468
+svdb pruned_fp32    s3 acc 0.911 Se_S 0.391 PPV_S 0.577 Se_V 0.790 F1_S 0.466
+svdb pruned_int8    s3 acc 0.911 Se_S 0.346 PPV_S 0.598 Se_V 0.789 F1_S 0.438
+svdb distill_fp32   s3 acc 0.908 Se_S 0.406 PPV_S 0.582 Se_V 0.779 F1_S 0.479
+svdb distill_int8   s3 acc 0.918 Se_S 0.387 PPV_S 0.594 Se_V 0.753 F1_S 0.469
+svdb proposed_fp32  s3 acc 0.925 Se_S 0.424 PPV_S 0.621 Se_V 0.785 F1_S 0.504
+svdb proposed_int8  s3 acc 0.928 Se_S 0.407 PPV_S 0.627 Se_V 0.764 F1_S 0.493
+svdb ref_fp32       s4 acc 0.893 Se_S 0.353 PPV_S 0.581 Se_V 0.801 F1_S 0.439
+svdb ref_ptq8       s4 acc 0.905 Se_S 0.359 PPV_S 0.588 Se_V 0.779 F1_S 0.446
+svdb ref_qat8       s4 acc 0.900 Se_S 0.364 PPV_S 0.578 Se_V 0.801 F1_S 0.447
+svdb pruned_fp32    s4 acc 0.904 Se_S 0.362 PPV_S 0.577 Se_V 0.809 F1_S 0.444
+svdb pruned_int8    s4 acc 0.909 Se_S 0.360 PPV_S 0.585 Se_V 0.799 F1_S 0.446
+svdb distill_fp32   s4 acc 0.894 Se_S 0.367 PPV_S 0.601 Se_V 0.816 F1_S 0.455
+svdb distill_int8   s4 acc 0.909 Se_S 0.375 PPV_S 0.610 Se_V 0.802 F1_S 0.464
+svdb proposed_fp32  s4 acc 0.910 Se_S 0.408 PPV_S 0.580 Se_V 0.777 F1_S 0.479
+svdb proposed_int8  s4 acc 0.918 Se_S 0.407 PPV_S 0.576 Se_V 0.751 F1_S 0.477
+
+svdb: Spearman rho (model ranking by F1_S, DS2 vs svdb) = 0.217  p = 0.576
+               DS2_F1_S  svdb_F1_S
+model                             
+distill_fp32      0.292      0.478
+distill_int8      0.288      0.474
+proposed_fp32     0.262      0.477
+proposed_int8     0.264      0.477
+pruned_fp32       0.280      0.474
+pruned_int8       0.272      0.463
+ref_fp32          0.275      0.480
+ref_ptq8          0.267      0.467
+ref_qat8          0.276      0.477
+incartdb ref_fp32       s0 acc 0.903 Se_S 0.908 PPV_S 0.269 Se_V 0.869 F1_S 0.416
+incartdb ref_ptq8       s0 acc 0.900 Se_S 0.887 PPV_S 0.292 Se_V 0.870 F1_S 0.439
+incartdb ref_qat8       s0 acc 0.916 Se_S 0.909 PPV_S 0.279 Se_V 0.871 F1_S 0.427
+incartdb pruned_fp32    s0 acc 0.921 Se_S 0.901 PPV_S 0.274 Se_V 0.867 F1_S 0.421
+incartdb pruned_int8    s0 acc 0.931 Se_S 0.896 PPV_S 0.282 Se_V 0.865 F1_S 0.429
+incartdb distill_fp32   s0 acc 0.931 Se_S 0.912 PPV_S 0.307 Se_V 0.870 F1_S 0.460
+incartdb distill_int8   s0 acc 0.944 Se_S 0.921 PPV_S 0.310 Se_V 0.865 F1_S 0.464
+incartdb proposed_fp32  s0 acc 0.939 Se_S 0.869 PPV_S 0.329 Se_V 0.842 F1_S 0.477
+incartdb proposed_int8  s0 acc 0.945 Se_S 0.838 PPV_S 0.335 Se_V 0.839 F1_S 0.479
+incartdb ref_fp32       s1 acc 0.915 Se_S 0.940 PPV_S 0.242 Se_V 0.863 F1_S 0.385
+incartdb ref_ptq8       s1 acc 0.910 Se_S 0.937 PPV_S 0.240 Se_V 0.867 F1_S 0.383
+incartdb ref_qat8       s1 acc 0.915 Se_S 0.942 PPV_S 0.251 Se_V 0.863 F1_S 0.396
+incartdb pruned_fp32    s1 acc 0.926 Se_S 0.942 PPV_S 0.250 Se_V 0.871 F1_S 0.395
+incartdb pruned_int8    s1 acc 0.920 Se_S 0.936 PPV_S 0.255 Se_V 0.877 F1_S 0.401
+incartdb distill_fp32   s1 acc 0.929 Se_S 0.916 PPV_S 0.279 Se_V 0.868 F1_S 0.427
+incartdb distill_int8   s1 acc 0.938 Se_S 0.928 PPV_S 0.276 Se_V 0.867 F1_S 0.425
+incartdb proposed_fp32  s1 acc 0.937 Se_S 0.865 PPV_S 0.325 Se_V 0.844 F1_S 0.472
+incartdb proposed_int8  s1 acc 0.948 Se_S 0.880 PPV_S 0.320 Se_V 0.828 F1_S 0.469
+incartdb ref_fp32       s2 acc 0.923 Se_S 0.933 PPV_S 0.270 Se_V 0.868 F1_S 0.418
+incartdb ref_ptq8       s2 acc 0.922 Se_S 0.921 PPV_S 0.297 Se_V 0.867 F1_S 0.449
+incartdb ref_qat8       s2 acc 0.921 Se_S 0.924 PPV_S 0.287 Se_V 0.875 F1_S 0.438
+incartdb pruned_fp32    s2 acc 0.926 Se_S 0.940 PPV_S 0.280 Se_V 0.875 F1_S 0.431
+incartdb pruned_int8    s2 acc 0.918 Se_S 0.927 PPV_S 0.299 Se_V 0.876 F1_S 0.452
+incartdb distill_fp32   s2 acc 0.934 Se_S 0.898 PPV_S 0.326 Se_V 0.873 F1_S 0.478
+incartdb distill_int8   s2 acc 0.943 Se_S 0.864 PPV_S 0.364 Se_V 0.874 F1_S 0.512
+incartdb proposed_fp32  s2 acc 0.942 Se_S 0.861 PPV_S 0.333 Se_V 0.858 F1_S 0.481
+incartdb proposed_int8  s2 acc 0.953 Se_S 0.871 PPV_S 0.350 Se_V 0.842 F1_S 0.499
+incartdb ref_fp32       s3 acc 0.924 Se_S 0.922 PPV_S 0.289 Se_V 0.865 F1_S 0.440
+incartdb ref_ptq8       s3 acc 0.936 Se_S 0.908 PPV_S 0.318 Se_V 0.865 F1_S 0.471
+incartdb ref_qat8       s3 acc 0.929 Se_S 0.917 PPV_S 0.304 Se_V 0.874 F1_S 0.457
+incartdb pruned_fp32    s3 acc 0.936 Se_S 0.920 PPV_S 0.304 Se_V 0.878 F1_S 0.457
+incartdb pruned_int8    s3 acc 0.941 Se_S 0.897 PPV_S 0.335 Se_V 0.880 F1_S 0.488
+incartdb distill_fp32   s3 acc 0.935 Se_S 0.923 PPV_S 0.303 Se_V 0.854 F1_S 0.456
+incartdb distill_int8   s3 acc 0.947 Se_S 0.924 PPV_S 0.323 Se_V 0.848 F1_S 0.479
+incartdb proposed_fp32  s3 acc 0.944 Se_S 0.902 PPV_S 0.327 Se_V 0.851 F1_S 0.480
+incartdb proposed_int8  s3 acc 0.951 Se_S 0.891 PPV_S 0.347 Se_V 0.851 F1_S 0.500
+incartdb ref_fp32       s4 acc 0.913 Se_S 0.876 PPV_S 0.280 Se_V 0.885 F1_S 0.424
+incartdb ref_ptq8       s4 acc 0.926 Se_S 0.901 PPV_S 0.291 Se_V 0.877 F1_S 0.440
+incartdb ref_qat8       s4 acc 0.920 Se_S 0.904 PPV_S 0.282 Se_V 0.888 F1_S 0.430
+incartdb pruned_fp32    s4 acc 0.932 Se_S 0.893 PPV_S 0.278 Se_V 0.888 F1_S 0.424
+incartdb pruned_int8    s4 acc 0.940 Se_S 0.899 PPV_S 0.285 Se_V 0.885 F1_S 0.432
+incartdb distill_fp32   s4 acc 0.926 Se_S 0.890 PPV_S 0.295 Se_V 0.870 F1_S 0.443
+incartdb distill_int8   s4 acc 0.937 Se_S 0.893 PPV_S 0.299 Se_V 0.867 F1_S 0.448
+incartdb proposed_fp32  s4 acc 0.938 Se_S 0.861 PPV_S 0.314 Se_V 0.827 F1_S 0.460
+incartdb proposed_int8  s4 acc 0.944 Se_S 0.848 PPV_S 0.306 Se_V 0.820 F1_S 0.450
+
+incartdb: Spearman rho (model ranking by F1_S, DS2 vs incartdb) = -0.333  p = 0.381
+               DS2_F1_S  incartdb_F1_S
+model                                 
+distill_fp32      0.292          0.453
+distill_int8      0.288          0.466
+proposed_fp32     0.262          0.474
+proposed_int8     0.264          0.479
+pruned_fp32       0.280          0.426
+pruned_int8       0.272          0.441
+ref_fp32          0.275          0.417
+ref_ptq8          0.267          0.436
+ref_qat8          0.276          0.430

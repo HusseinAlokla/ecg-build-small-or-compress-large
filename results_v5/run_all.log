@@ -1,0 +1,24 @@
+[2026-11-28 13:21:52] run_all start  python 3.13.18
+[2026-11-28 13:21:52] START check_gpu  (~seconds)
+[2026-11-28 13:22:00] done  check_gpu in 0.1 min
+[2026-11-28 13:22:00] START check_caches  (~seconds)
+[2026-11-28 13:22:00] done  check_caches in 0.0 min
+[2026-11-28 13:22:00] START smoke_test  (~2 min)
+[2026-11-28 13:22:24] done  smoke_test in 0.4 min
+[2026-11-28 13:22:24] START tune  (~2-2.5 h)
+[2026-11-28 16:27:20] done  tune in 184.9 min
+[2026-11-28 16:27:20] START core_32k  (~1.5-2 h)
+[2026-11-28 18:37:55] done  core_32k in 130.6 min
+[2026-11-28 18:37:55] START stats_core  (~5 min)
+[2026-11-28 18:42:31] done  stats_core in 4.6 min
+[2026-11-28 18:42:31] START alarms_core  (~1 min)
+[2026-11-28 18:42:50] done  alarms_core in 0.3 min
+[2026-11-28 18:42:50] START core_8k  (~1-1.5 h)
+[2026-11-28 20:08:47] done  core_8k in 86.0 min
+[2026-11-28 20:08:47] START stats_8k  (~5 min)
+[2026-11-28 20:12:20] done  stats_8k in 3.6 min
+[2026-11-28 20:12:20] START external  (~5 min)
+[2026-11-28 20:14:29] done  external in 2.2 min
+[2026-11-28 20:14:29] START stats_incart  (~10-30 min)
+[2026-11-28 20:48:05] done  stats_incart in 33.6 min
+[2026-11-28 20:48:05] ALL DONE in 446 min

@@ -1,0 +1,83 @@
+[2026-11-27 13:32:11] run_all start  python 3.13.18
+[2026-11-27 13:32:11] START check_gpu  (~seconds)
+[2026-11-27 13:32:19] done  check_gpu in 0.1 min
+[2026-11-27 13:32:19] START data_mitdb  (~3 min)
+[2026-11-27 13:32:45] done  data_mitdb in 0.4 min
+[2026-11-27 13:32:45] START check_data  (~seconds)
+[2026-11-27 13:32:48] done  check_data in 0.1 min
+[2026-11-27 13:32:48] START data_detected  (~3 min)
+[2026-11-27 13:33:55] done  data_detected in 1.1 min
+[2026-11-27 13:33:55] START data_external  (~15-30 min (download))
+[2026-11-27 13:48:43] FAILED data_external (exit 1) after 14.8 min - see results_v4/step_data_external.log
+[2026-11-27 13:48:43] fix the problem, then run  python run_all.py  again
+[2026-11-27 14:39:41] run_all start  python 3.13.18
+[2026-11-27 14:39:41] skip check_gpu (done)
+[2026-11-27 14:39:41] skip data_mitdb (done)
+[2026-11-27 14:39:41] skip check_data (done)
+[2026-11-27 14:39:41] skip data_detected (done)
+[2026-11-27 14:39:41] START smoke_test  (~1 min)
+[2026-11-27 14:40:01] done  smoke_test in 0.3 min
+[2026-11-27 14:40:01] START tune  (~30 min)
+[2026-11-27 15:11:00] done  tune in 31.0 min
+[2026-11-27 15:11:00] START core_32k  (~25 min)
+[2026-11-27 15:34:58] done  core_32k in 24.0 min
+[2026-11-27 15:34:58] START stats_core  (~3 min)
+[2026-11-27 15:39:43] FAILED stats_core (exit 1) after 4.7 min - see results_v4/step_stats_core.log
+[2026-11-27 15:39:43] fix the problem, then run  python run_all.py  again
+[2026-11-27 15:43:30] run_all start  python 3.13.18
+[2026-11-27 15:43:30] skip check_gpu (done)
+[2026-11-27 15:43:30] skip data_mitdb (done)
+[2026-11-27 15:43:30] skip check_data (done)
+[2026-11-27 15:43:30] skip data_detected (done)
+[2026-11-27 15:43:30] skip smoke_test (done)
+[2026-11-27 15:43:30] skip tune (done)
+[2026-11-27 15:43:30] skip core_32k (done)
+[2026-11-27 15:43:30] START stats_core  (~3 min)
+[2026-11-27 15:48:07] done  stats_core in 4.6 min
+[2026-11-27 15:48:07] START alarms_core  (~1 min)
+[2026-11-27 15:48:25] done  alarms_core in 0.3 min
+[2026-11-27 15:48:25] START core_8k  (~15 min)
+[2026-11-27 16:03:58] done  core_8k in 15.6 min
+[2026-11-27 16:03:58] START stats_8k  (~3 min)
+[2026-11-27 16:07:29] done  stats_8k in 3.5 min
+[2026-11-27 16:07:29] START robust  (~10 min)
+[2026-11-27 16:21:14] done  robust in 13.8 min
+[2026-11-27 16:21:14] START ablation  (~40 min)
+[2026-11-27 17:16:02] done  ablation in 54.8 min
+[2026-11-27 17:16:02] START stats_ablation  (~3 min)
+[2026-11-27 17:24:23] done  stats_ablation in 8.4 min
+[2026-11-27 17:24:23] START causal_core  (~25 min)
+[2026-11-27 17:57:20] done  causal_core in 33.0 min
+[2026-11-27 17:57:20] START stats_causal  (~3 min)
+[2026-11-27 18:02:06] done  stats_causal in 4.8 min
+[2026-11-27 18:02:06] START data_external  (~5-30 min (download))
+[2026-11-27 18:07:43] done  data_external in 5.6 min
+[2026-11-27 18:07:43] START external  (~10 min)
+[2026-11-27 18:11:54] done  external in 4.2 min
+[2026-11-27 18:11:54] START stats_svdb  (~3 min)
+[2026-11-27 18:48:31] done  stats_svdb in 36.6 min
+[2026-11-27 18:48:31] START stats_incart  (~3 min)
+[2026-11-27 19:33:11] done  stats_incart in 44.7 min
+[2026-11-27 19:33:11] ALL DONE in 230 min
+[2026-11-27 19:33:11] run_all start  python 3.13.18
+[2026-11-27 19:33:11] skip check_gpu (done)
+[2026-11-27 19:33:11] skip data_mitdb (done)
+[2026-11-27 19:33:11] skip check_data (done)
+[2026-11-27 19:33:11] skip data_detected (done)
+[2026-11-27 19:33:11] skip smoke_test (done)
+[2026-11-27 19:33:11] skip tune (done)
+[2026-11-27 19:33:11] skip core_32k (done)
+[2026-11-27 19:33:11] skip stats_core (done)
+[2026-11-27 19:33:11] skip alarms_core (done)
+[2026-11-27 19:33:11] skip core_8k (done)
+[2026-11-27 19:33:11] skip stats_8k (done)
+[2026-11-27 19:33:11] skip robust (done)
+[2026-11-27 19:33:11] skip ablation (done)
+[2026-11-27 19:33:11] skip stats_ablation (done)
+[2026-11-27 19:33:11] skip causal_core (done)
+[2026-11-27 19:33:11] skip stats_causal (done)
+[2026-11-27 19:33:11] skip data_external (done)
+[2026-11-27 19:33:11] skip external (done)
+[2026-11-27 19:33:11] skip stats_svdb (done)
+[2026-11-27 19:33:11] skip stats_incart (done)
+[2026-11-27 19:33:11] ALL DONE in 0 min

@@ -1,0 +1,113 @@
+== main (mean over seeds) ==
+                     acc_mean  Se_S_mean  PPV_S_mean  F1_S_mean  Se_V_mean  F1_V_mean  Se_F_mean  dSe_S_mean  H_S_mean
+model                                                                                                                 
+abl_focal_loss_fp32     0.923      0.230       0.293      0.257      0.943      0.835      0.555      -0.024     0.030
+abl_focal_loss_int8     0.935      0.250       0.300      0.272      0.934      0.904      0.502      -0.004     0.022
+abl_full_fp32           0.923      0.237       0.289      0.260      0.948      0.846      0.496      -0.016     0.058
+abl_full_int8           0.934      0.238       0.300      0.265      0.938      0.906      0.442      -0.016     0.049
+abl_no_context_fp32     0.919      0.117       0.177      0.140      0.895      0.854      0.372      -0.137     0.111
+abl_no_context_int8     0.923      0.104       0.181      0.130      0.855      0.859      0.360      -0.150     0.120
+abl_no_irr_fp32         0.921      0.296       0.273      0.283      0.950      0.864      0.537       0.042     0.060
+abl_no_irr_int8         0.932      0.284       0.283      0.283      0.941      0.925      0.473       0.030     0.031
+abl_no_med_fp32         0.924      0.354       0.363      0.357      0.947      0.842      0.552       0.100     0.080
+abl_no_med_int8         0.936      0.366       0.368      0.365      0.938      0.909      0.479       0.113     0.069
+abl_plain_loss_fp32     0.941      0.152       0.353      0.211      0.954      0.906      0.350      -0.102     0.053
+abl_plain_loss_int8     0.946      0.153       0.379      0.216      0.943      0.937      0.309      -0.101     0.047
+abl_raw_beat_fp32       0.928      0.264       0.424      0.323      0.945      0.857      0.036       0.010     0.087
+abl_raw_beat_int8       0.932      0.269       0.426      0.327      0.939      0.868      0.028       0.015     0.083
+abl_v3_inputs_fp32      0.922      0.386       0.405      0.390      0.941      0.860      0.025       0.132     0.131
+abl_v3_inputs_int8      0.922      0.390       0.404      0.391      0.936      0.864      0.026       0.136     0.141
+ref_fp32                0.892      0.254       0.301      0.275      0.926      0.710      0.337       0.000     0.000
+
+== bootstrap 95 % CI (RQ1: H_S above 0?  RQ2: F1_S proposed − compressed excludes 0?) ==
+              model  stat   mean  ci_lo  ci_hi  excludes_zero
+abl_focal_loss_fp32 dSe_S -0.016 -0.082  0.064          False
+abl_focal_loss_fp32   H_S  0.034 -0.020  0.095          False
+abl_focal_loss_int8 dSe_S  0.001 -0.070  0.087          False
+abl_focal_loss_int8   H_S  0.029 -0.033  0.099          False
+      abl_full_fp32 dSe_S -0.015 -0.107  0.071          False
+      abl_full_fp32   H_S  0.054 -0.019  0.118          False
+      abl_full_int8 dSe_S -0.017 -0.111  0.072          False
+      abl_full_int8   H_S  0.046 -0.037  0.115          False
+abl_no_context_fp32 dSe_S -0.134 -0.402  0.097          False
+abl_no_context_fp32   H_S  0.122 -0.005  0.364          False
+abl_no_context_int8 dSe_S -0.160 -0.446  0.046          False
+abl_no_context_int8   H_S  0.135  0.007  0.408           True
+    abl_no_irr_fp32 dSe_S  0.046 -0.198  0.257          False
+    abl_no_irr_fp32   H_S  0.086  0.001  0.242           True
+    abl_no_irr_int8 dSe_S  0.040 -0.204  0.276          False
+    abl_no_irr_int8   H_S  0.073 -0.011  0.249          False
+    abl_no_med_fp32 dSe_S  0.078 -0.032  0.238          False
+    abl_no_med_fp32   H_S  0.069 -0.012  0.198          False
+    abl_no_med_int8 dSe_S  0.089 -0.027  0.238          False
+    abl_no_med_int8   H_S  0.058 -0.024  0.185          False
+abl_plain_loss_fp32 dSe_S -0.104 -0.177 -0.045           True
+abl_plain_loss_fp32   H_S  0.057 -0.008  0.134          False
+abl_plain_loss_int8 dSe_S -0.106 -0.186 -0.049           True
+abl_plain_loss_int8   H_S  0.054 -0.012  0.138          False
+  abl_raw_beat_fp32 dSe_S  0.008 -0.275  0.260          False
+  abl_raw_beat_fp32   H_S  0.108 -0.001  0.268          False
+  abl_raw_beat_int8 dSe_S  0.012 -0.274  0.262          False
+  abl_raw_beat_int8   H_S  0.102 -0.001  0.269          False
+ abl_v3_inputs_fp32 dSe_S  0.109 -0.281  0.351          False
+ abl_v3_inputs_fp32   H_S  0.150  0.006  0.344           True
+ abl_v3_inputs_int8 dSe_S  0.109 -0.295  0.357          False
+ abl_v3_inputs_int8   H_S  0.158  0.011  0.350           True
+
+== Wilcoxon (per-patient Se vs ref_fp32, Holm) and Friedman ==
+cls               model  n_patients  median_diff      p  p_holm  significant_0.05
+  S abl_focal_loss_fp32           8      -0.0073 0.6875  1.0000             False
+  S abl_focal_loss_int8           8       0.0036 0.9375  1.0000             False
+  S       abl_full_fp32           8      -0.0067 0.4688  1.0000             False
+  S       abl_full_int8           8      -0.0067 0.5781  1.0000             False
+  S abl_no_context_fp32           8      -0.1613 0.1094  1.0000             False
+  S abl_no_context_int8           8      -0.1706 0.0391  0.5469             False
+  S     abl_no_irr_fp32           8      -0.0036 0.7422  1.0000             False
+  S     abl_no_irr_int8           8       0.0027 0.8125  1.0000             False
+  S     abl_no_med_fp32           8       0.0255 0.4688  1.0000             False
+  S     abl_no_med_int8           8       0.0364 0.5781  1.0000             False
+  S abl_plain_loss_fp32           8      -0.0727 0.0156  0.2500             False
+  S abl_plain_loss_int8           8      -0.0823 0.0156  0.2500             False
+  S   abl_raw_beat_fp32           8      -0.0056 0.5781  1.0000             False
+  S   abl_raw_beat_int8           8      -0.0056 0.3828  1.0000             False
+  S  abl_v3_inputs_fp32           8       0.0061 0.8438  1.0000             False
+  S  abl_v3_inputs_int8           8      -0.0048 0.7422  1.0000             False
+  S       FRIEDMAN(all)           8          NaN 0.0059     NaN             False
+  V abl_focal_loss_fp32          10       0.0165 0.0488  0.7324             False
+  V abl_focal_loss_int8          10       0.0022 0.1641  1.0000             False
+  V       abl_full_fp32          10       0.0182 0.0371  0.5938             False
+  V       abl_full_int8          10       0.0040 0.2754  1.0000             False
+  V abl_no_context_fp32          10      -0.0258 0.2324  1.0000             False
+  V abl_no_context_int8          10      -0.0501 0.1055  1.0000             False
+  V     abl_no_irr_fp32          10       0.0127 0.0488  0.7324             False
+  V     abl_no_irr_int8          10       0.0085 0.2324  1.0000             False
+  V     abl_no_med_fp32          10       0.0120 0.0547  0.7324             False
+  V     abl_no_med_int8          10       0.0089 0.1309  1.0000             False
+  V abl_plain_loss_fp32          10       0.0130 0.1055  1.0000             False
+  V abl_plain_loss_int8          10       0.0068 0.2324  1.0000             False
+  V   abl_raw_beat_fp32          10       0.0314 0.2754  1.0000             False
+  V   abl_raw_beat_int8          10       0.0269 0.2754  1.0000             False
+  V  abl_v3_inputs_fp32          10       0.0318 0.2754  1.0000             False
+  V  abl_v3_inputs_int8          10       0.0198 0.3223  1.0000             False
+  V       FRIEDMAN(all)          10          NaN 0.0018     NaN             False
+
+== without records 232 and 213: Se_S / F1_S / H_S ==
+                     Se_S_mean  F1_S_mean  H_S_mean
+model                                              
+abl_focal_loss_fp32      0.475      0.248     0.043
+abl_focal_loss_int8      0.486      0.245     0.047
+abl_full_fp32            0.457      0.233     0.052
+abl_full_int8            0.446      0.236     0.040
+abl_no_context_fp32      0.434      0.243     0.012
+abl_no_context_int8      0.384      0.234     0.047
+abl_no_irr_fp32          0.620      0.253     0.120
+abl_no_irr_int8          0.625      0.264     0.124
+abl_no_med_fp32          0.519      0.258     0.059
+abl_no_med_int8          0.527      0.257     0.045
+abl_plain_loss_fp32      0.352      0.281     0.063
+abl_plain_loss_int8      0.346      0.290     0.062
+abl_raw_beat_fp32        0.603      0.396     0.087
+abl_raw_beat_int8        0.604      0.394     0.084
+abl_v3_inputs_fp32       0.663      0.333     0.159
+abl_v3_inputs_int8       0.656      0.330     0.152
+ref_fp32                 0.471      0.237     0.000

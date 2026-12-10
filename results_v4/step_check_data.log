@@ -1,0 +1,59 @@
+shapes  DS1: (50969, 1, 252) (50969, 16) | DS2: (49661, 1, 252) (49661, 16)
+
+Class counts (N, S, V, F)
+  DS1: {'N': 45824, 'S': 943, 'V': 3788, 'F': 414}  total=50969
+  DS2: {'N': 44218, 'S': 1836, 'V': 3219, 'F': 388}  total=49661
+
+Patient overlap DS1/DS2: none  (OK)
+No NaN/inf in beats or RR features  (OK)
+
+RR feature ranges on DS1 (prev, next, prev/local, next/local, prev/next, prev/long):
+  rr_prev        min 0.250  median 0.739  max 3.000
+  rr_next        min 0.250  median 0.739  max 3.000
+  rr_prev_local  min 0.301  median 0.998  max 3.370
+  rr_next_local  min 0.289  median 0.998  max 5.208
+  rr_prev_next   min 0.181  median 1.004  max 4.551
+  rr_prev_long   min 0.297  median 1.000  max 4.526
+
+S/V/F beats per DS2 patient (per-patient tests need >=10 beats of the class)
+  100: S=  33 V=   1 F=  0
+  103: S=   2 V=   0 F=  0
+  105: S=   0 V=  41 F=  0
+  111: S=   0 V=   1 F=  0
+  113: S=   6 V=   0 F=  0
+  117: S=   1 V=   0 F=  0
+  121: S=   1 V=   1 F=  0
+  123: S=   0 V=   3 F=  0
+  200: S=  30 V= 825 F=  2
+  202: S=  55 V=  19 F=  1
+  210: S=  22 V= 195 F= 10
+  212: S=   0 V=   0 F=  0
+  213: S=  28 V= 220 F=362
+  214: S=   0 V= 256 F=  1
+  219: S=   7 V=  64 F=  1
+  221: S=   0 V= 396 F=  0
+  222: S= 209 V=   0 F=  0
+  228: S=   3 V= 362 F=  0
+  231: S=   1 V=   2 F=  0
+  232: S=1381 V=   0 F=  0
+  233: S=   7 V= 830 F= 11
+  234: S=  50 V=   3 F=  0
+DS2 patients with >=10 S beats: 8
+
+v4 inputs: FEATS=['rr6', 'med', 'irr', 'tmpl', 'dif_only']  context vector 16 features, 1 input channel(s)
+  rr_prev_med10        min 0.257  median 1.000  max 4.557
+  rr_next_med10        min 0.257  median 1.000  max 5.255
+  rr_prev_med50        min 0.295  median 1.000  max 4.491
+  rr_prev_minus_med50  min -0.847  median 0.000  max 2.332
+  irr_rmssd16          min 0.000  median 0.054  max 1.659
+  irr_pnn16            min 0.000  median 0.200  max 1.000
+  irr_cv16             min 0.000  median 0.051  max 0.841
+  tmpl_e_all           min 0.000  median 0.145  max 1.961
+  tmpl_e_p             min 0.000  median 0.096  max 2.436
+  tmpl_e_qrs           min 0.000  median 0.240  max 4.685
+
+All checks passed.
+
+Rhythm labels in DS2 (beats): {np.str_('(AB'): 119, np.str_('(AFIB'): 7872, np.str_('(AFL'): 845, np.str_('(B'): 1915, np.str_('(BII'): 420, np.str_('(N'): 36159, np.str_('(NOD'): 237, np.str_('(SBR'): 1778, np.str_('(SVTA'): 66, np.str_('(T'): 178, np.str_('(VT'): 72}
+
+Saved sample_beats.png  (look at it: R-peak should sit at t=0)

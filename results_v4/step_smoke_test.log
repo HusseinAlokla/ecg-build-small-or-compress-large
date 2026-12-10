@@ -1,0 +1,31 @@
+[14:39:50] Device: cuda  torch 2.14.1+cu130  budget 32 kB  seeds [0, 1, 2, 3, 4]
+[14:39:51] === seed 0 ===
+[14:39:56] ref ep 01 loss 1.0258
+[14:39:56] ref trained in 0.1 min
+[14:39:56]   ref_fp32       s0  acc 0.9325  Se_S 0.000 PPV_S 0.000  Se_V 0.786 PPV_V 0.747  Se_F 0.000  F1_S 0.000
+[14:39:56]   ref_ptq8       s0  acc 0.9337  Se_S 0.000 PPV_S 0.000  Se_V 0.790 PPV_V 0.760  Se_F 0.000  F1_S 0.000
+[14:39:57] ref-qat8 ep 01 loss 1.0326
+[14:39:57]   ref_qat8       s0  acc 0.9325  Se_S 0.000 PPV_S 0.000  Se_V 0.831 PPV_V 0.720  Se_F 0.000  F1_S 0.000
+[14:39:58] pruned-ft ep 01 loss 0.9007
+[14:39:58]   pruned_fp32    s0  acc 0.9197  Se_S 0.000 PPV_S 0.000  Se_V 0.935 PPV_V 0.579  Se_F 0.000  F1_S 0.000
+[14:39:58]   pruned_int8    s0  acc 0.9200  Se_S 0.000 PPV_S 0.000  Se_V 0.931 PPV_V 0.582  Se_F 0.000  F1_S 0.000
+[14:39:58] distill ep 01 loss 0.5300
+[14:39:58]   distill_fp32   s0  acc 0.8662  Se_S 0.164 PPV_S 0.089  Se_V 0.012 PPV_V 1.000  Se_F 0.000  F1_S 0.115
+[14:39:59]   distill_int8   s0  acc 0.8665  Se_S 0.164 PPV_S 0.089  Se_V 0.012 PPV_V 1.000  Se_F 0.000  F1_S 0.116
+[14:39:59] proposed ep 01 loss 1.0229
+[14:39:59]   proposed_fp32  s0  acc 0.8582  Se_S 0.219 PPV_S 0.096  Se_V 0.000 PPV_V 0.000  Se_F 0.000  F1_S 0.134
+[14:39:59]   proposed_int8  s0  acc 0.8600  Se_S 0.203 PPV_S 0.093  Se_V 0.000 PPV_V 0.000  Se_F 0.000  F1_S 0.127
+[14:39:59] done. summary -> <repo folder>\results_smoketest\core\summary.csv
+[14:39:59] 
+                acc      Se_S     PPV_S      F1_S      Se_V     PPV_V      F1_V      Se_F     macroF1_SV    
+               mean std  mean std  mean std  mean std  mean std  mean std  mean std  mean std       mean std
+model                                                                                                       
+ref_fp32      0.932 NaN 0.000 NaN 0.000 NaN 0.000 NaN 0.786 NaN 0.747 NaN 0.766 NaN 0.000 NaN      0.383 NaN
+ref_ptq8      0.934 NaN 0.000 NaN 0.000 NaN 0.000 NaN 0.790 NaN 0.760 NaN 0.775 NaN 0.000 NaN      0.387 NaN
+ref_qat8      0.932 NaN 0.000 NaN 0.000 NaN 0.000 NaN 0.831 NaN 0.720 NaN 0.772 NaN 0.000 NaN      0.386 NaN
+pruned_fp32   0.920 NaN 0.000 NaN 0.000 NaN 0.000 NaN 0.935 NaN 0.579 NaN 0.715 NaN 0.000 NaN      0.357 NaN
+pruned_int8   0.920 NaN 0.000 NaN 0.000 NaN 0.000 NaN 0.931 NaN 0.582 NaN 0.716 NaN 0.000 NaN      0.358 NaN
+distill_fp32  0.866 NaN 0.164 NaN 0.089 NaN 0.115 NaN 0.012 NaN 1.000 NaN 0.024 NaN 0.000 NaN      0.069 NaN
+distill_int8  0.867 NaN 0.164 NaN 0.089 NaN 0.116 NaN 0.012 NaN 1.000 NaN 0.024 NaN 0.000 NaN      0.070 NaN
+proposed_fp32 0.858 NaN 0.219 NaN 0.096 NaN 0.134 NaN 0.000 NaN 0.000 NaN 0.000 NaN 0.000 NaN      0.067 NaN
+proposed_int8 0.860 NaN 0.203 NaN 0.093 NaN 0.127 NaN 0.000 NaN 0.000 NaN 0.000 NaN 0.000 NaN      0.064 NaN

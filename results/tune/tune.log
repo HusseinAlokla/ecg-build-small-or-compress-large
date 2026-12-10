@@ -1,0 +1,37 @@
+[15:51:49] ref lr 0.0003 fold 0: sel(macroF1 S,V) 0.319  Se_S 0.02 Se_V 0.92  val patients [114, 118, 207, 208, 215]
+[15:52:46] ref lr 0.0003 fold 1: sel(macroF1 S,V) 0.547  Se_S 0.23 Se_V 1.00  val patients [106, 115, 201, 205, 230]
+[15:53:46] ref lr 0.0003 fold 2: sel(macroF1 S,V) 0.265  Se_S 0.11 Se_V 0.95  val patients [101, 112, 124, 203]
+[15:54:46] ref lr 0.0003 fold 3: sel(macroF1 S,V) 0.847  Se_S 0.66 Se_V 0.97  val patients [108, 116, 119, 209]
+[15:55:46] ref lr 0.0003 fold 4: sel(macroF1 S,V) 0.771  Se_S 0.56 Se_V 0.74  val patients [109, 122, 220, 223]
+[15:55:46] ref lr 0.0003: mean 0.550 ± 0.233
+[15:56:44] ref lr 0.001 fold 0: sel(macroF1 S,V) 0.348  Se_S 0.05 Se_V 0.94  val patients [114, 118, 207, 208, 215]
+[15:57:43] ref lr 0.001 fold 1: sel(macroF1 S,V) 0.520  Se_S 0.20 Se_V 1.00  val patients [106, 115, 201, 205, 230]
+[15:58:45] ref lr 0.001 fold 2: sel(macroF1 S,V) 0.264  Se_S 0.13 Se_V 0.93  val patients [101, 112, 124, 203]
+[15:59:47] ref lr 0.001 fold 3: sel(macroF1 S,V) 0.823  Se_S 0.71 Se_V 0.97  val patients [108, 116, 119, 209]
+[16:00:47] ref lr 0.001 fold 4: sel(macroF1 S,V) 0.776  Se_S 0.56 Se_V 0.76  val patients [109, 122, 220, 223]
+[16:00:47] ref lr 0.001: mean 0.546 ± 0.223
+[16:01:44] ref lr 0.003 fold 0: sel(macroF1 S,V) 0.448  Se_S 0.27 Se_V 0.92  val patients [114, 118, 207, 208, 215]
+[16:02:43] ref lr 0.003 fold 1: sel(macroF1 S,V) 0.535  Se_S 0.24 Se_V 0.99  val patients [106, 115, 201, 205, 230]
+[16:03:44] ref lr 0.003 fold 2: sel(macroF1 S,V) 0.277  Se_S 0.13 Se_V 0.93  val patients [101, 112, 124, 203]
+[16:04:45] ref lr 0.003 fold 3: sel(macroF1 S,V) 0.674  Se_S 0.31 Se_V 0.98  val patients [108, 116, 119, 209]
+[16:05:46] ref lr 0.003 fold 4: sel(macroF1 S,V) 0.782  Se_S 0.57 Se_V 0.75  val patients [109, 122, 220, 223]
+[16:05:46] ref lr 0.003: mean 0.543 ± 0.176
+[16:06:44] tiny lr 0.0003 fold 0: sel(macroF1 S,V) 0.483  Se_S 0.21 Se_V 0.92  val patients [114, 118, 207, 208, 215]
+[16:07:45] tiny lr 0.0003 fold 1: sel(macroF1 S,V) 0.514  Se_S 0.29 Se_V 1.00  val patients [106, 115, 201, 205, 230]
+[16:08:48] tiny lr 0.0003 fold 2: sel(macroF1 S,V) 0.270  Se_S 0.16 Se_V 0.94  val patients [101, 112, 124, 203]
+[16:09:51] tiny lr 0.0003 fold 3: sel(macroF1 S,V) 0.769  Se_S 0.55 Se_V 0.98  val patients [108, 116, 119, 209]
+[16:10:53] tiny lr 0.0003 fold 4: sel(macroF1 S,V) 0.789  Se_S 0.59 Se_V 0.83  val patients [109, 122, 220, 223]
+[16:10:53] tiny lr 0.0003: mean 0.565 ± 0.194
+[16:11:51] tiny lr 0.001 fold 0: sel(macroF1 S,V) 0.347  Se_S 0.07 Se_V 0.92  val patients [114, 118, 207, 208, 215]
+[16:12:51] tiny lr 0.001 fold 1: sel(macroF1 S,V) 0.503  Se_S 0.24 Se_V 0.99  val patients [106, 115, 201, 205, 230]
+[16:13:51] tiny lr 0.001 fold 2: sel(macroF1 S,V) 0.248  Se_S 0.08 Se_V 0.96  val patients [101, 112, 124, 203]
+[16:14:52] tiny lr 0.001 fold 3: sel(macroF1 S,V) 0.749  Se_S 0.40 Se_V 0.98  val patients [108, 116, 119, 209]
+[16:15:52] tiny lr 0.001 fold 4: sel(macroF1 S,V) 0.823  Se_S 0.65 Se_V 0.84  val patients [109, 122, 220, 223]
+[16:15:52] tiny lr 0.001: mean 0.534 ± 0.222
+[16:16:48] tiny lr 0.003 fold 0: sel(macroF1 S,V) 0.444  Se_S 0.19 Se_V 0.90  val patients [114, 118, 207, 208, 215]
+[16:17:47] tiny lr 0.003 fold 1: sel(macroF1 S,V) 0.539  Se_S 0.25 Se_V 0.99  val patients [106, 115, 201, 205, 230]
+[16:18:48] tiny lr 0.003 fold 2: sel(macroF1 S,V) 0.241  Se_S 0.11 Se_V 0.95  val patients [101, 112, 124, 203]
+[16:19:49] tiny lr 0.003 fold 3: sel(macroF1 S,V) 0.713  Se_S 0.34 Se_V 0.98  val patients [108, 116, 119, 209]
+[16:20:48] tiny lr 0.003 fold 4: sel(macroF1 S,V) 0.821  Se_S 0.65 Se_V 0.79  val patients [109, 122, 220, 223]
+[16:20:48] tiny lr 0.003: mean 0.551 ± 0.203
+[16:20:48] chosen learning rates -> <repo folder>\results\lr.json: {'ref': 0.0003, 'tiny': 0.0003}

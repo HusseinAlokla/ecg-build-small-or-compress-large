@@ -1,0 +1,72 @@
+== main (mean over seeds) ==
+               acc_mean  Se_S_mean  PPV_S_mean  F1_S_mean  Se_V_mean  F1_V_mean  Se_F_mean  dSe_S_mean  H_S_mean
+model                                                                                                           
+distill_fp32      0.910      0.257       0.341      0.292      0.932      0.781      0.457       0.003     0.011
+distill_int8      0.931      0.250       0.344      0.288      0.926      0.898      0.438      -0.004    -0.001
+proposed_fp32     0.924      0.234       0.299      0.262      0.950      0.845      0.520      -0.020     0.045
+proposed_int8     0.936      0.230       0.311      0.264      0.940      0.906      0.476      -0.024     0.037
+pruned_fp32       0.903      0.263       0.301      0.280      0.927      0.757      0.313       0.009     0.026
+pruned_int8       0.913      0.248       0.307      0.272      0.924      0.810      0.329      -0.006     0.024
+ref_fp32          0.892      0.254       0.301      0.275      0.926      0.710      0.337       0.000     0.000
+ref_ptq8          0.908      0.237       0.309      0.267      0.922      0.782      0.352      -0.016     0.000
+ref_qat8          0.902      0.253       0.305      0.276      0.925      0.752      0.337      -0.001    -0.002
+
+== bootstrap 95 % CI (RQ1: H_S above 0?  RQ2: F1_S proposed − compressed excludes 0?) ==
+        model                stat   mean  ci_lo  ci_hi  excludes_zero
+ distill_fp32               dSe_S  0.009 -0.025  0.056          False
+ distill_fp32                 H_S  0.014 -0.013  0.043          False
+ distill_fp32 F1_S_proposed_minus -0.025 -0.094  0.044          False
+ distill_int8               dSe_S  0.000 -0.046  0.051          False
+ distill_int8                 H_S  0.001 -0.040  0.044          False
+ distill_int8 F1_S_proposed_minus -0.021 -0.082  0.042          False
+proposed_fp32               dSe_S -0.017 -0.098  0.055          False
+proposed_fp32                 H_S  0.042 -0.021  0.099          False
+proposed_fp32 F1_S_proposed_minus  0.003 -0.019  0.027          False
+proposed_int8               dSe_S -0.022 -0.105  0.056          False
+proposed_int8                 H_S  0.032 -0.038  0.099          False
+  pruned_fp32               dSe_S  0.005 -0.028  0.043          False
+  pruned_fp32                 H_S  0.019 -0.008  0.053          False
+  pruned_fp32 F1_S_proposed_minus -0.004 -0.110  0.079          False
+  pruned_int8               dSe_S -0.013 -0.055  0.036          False
+  pruned_int8                 H_S  0.020 -0.015  0.059          False
+  pruned_int8 F1_S_proposed_minus  0.002 -0.098  0.083          False
+     ref_ptq8               dSe_S -0.019 -0.039 -0.005           True
+     ref_ptq8                 H_S  0.003 -0.017  0.026          False
+     ref_ptq8 F1_S_proposed_minus  0.003 -0.092  0.091          False
+     ref_qat8               dSe_S -0.002 -0.016  0.012          False
+     ref_qat8                 H_S  0.001 -0.011  0.017          False
+     ref_qat8 F1_S_proposed_minus -0.003 -0.105  0.085          False
+
+== Wilcoxon (per-patient Se vs ref_fp32, Holm) and Friedman ==
+cls         model  n_patients  median_diff      p  p_holm  significant_0.05
+  S  distill_fp32           8       0.0018 0.1875  1.0000             False
+  S  distill_int8           8      -0.0047 0.9375  1.0000             False
+  S proposed_fp32           8      -0.0093 0.3750  1.0000             False
+  S proposed_int8           8      -0.0148 0.2969  1.0000             False
+  S   pruned_fp32           8       0.0000 0.3125  1.0000             False
+  S   pruned_int8           8      -0.0102 0.1562  1.0000             False
+  S      ref_ptq8           8      -0.0158 0.0625  0.5000             False
+  S      ref_qat8           8      -0.0002 0.3125  1.0000             False
+  S FRIEDMAN(all)           8          NaN 0.0348     NaN             False
+  V  distill_fp32          10       0.0041 0.0273  0.2188             False
+  V  distill_int8          10       0.0013 0.7422  1.0000             False
+  V proposed_fp32          10       0.0147 0.0371  0.2598             False
+  V proposed_int8          10       0.0059 0.2031  1.0000             False
+  V   pruned_fp32          10       0.0000 0.8125  1.0000             False
+  V   pruned_int8          10      -0.0011 0.4258  1.0000             False
+  V      ref_ptq8          10      -0.0011 0.3828  1.0000             False
+  V      ref_qat8          10       0.0005 0.9453  1.0000             False
+  V FRIEDMAN(all)          10          NaN 0.0318     NaN             False
+
+== without records 232 and 213: Se_S / F1_S / H_S ==
+               Se_S_mean  F1_S_mean  H_S_mean
+model                                        
+distill_fp32       0.501      0.277     0.021
+distill_int8       0.484      0.276     0.002
+proposed_fp32      0.459      0.244     0.038
+proposed_int8      0.454      0.252     0.023
+pruned_fp32        0.467      0.230     0.004
+pruned_int8        0.440      0.231     0.012
+ref_fp32           0.471      0.237     0.000
+ref_ptq8           0.444      0.240     0.009
+ref_qat8           0.468      0.240     0.003

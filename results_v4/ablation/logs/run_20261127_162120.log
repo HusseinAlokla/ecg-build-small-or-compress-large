@@ -1,0 +1,101 @@
+[16:22:57]   abl_full_fp32  s0  acc 0.9306  Se_S 0.329 PPV_S 0.398  Se_V 0.962 PPV_V 0.764  Se_F 0.436  F1_S 0.360
+[16:22:59]   abl_full_int8  s0  acc 0.9407  Se_S 0.338 PPV_S 0.403  Se_V 0.947 PPV_V 0.892  Se_F 0.430  F1_S 0.368
+[16:24:16]   abl_raw_beat_fp32 s0  acc 0.9273  Se_S 0.134 PPV_S 0.282  Se_V 0.950 PPV_V 0.723  Se_F 0.046  F1_S 0.182
+[16:24:17]   abl_raw_beat_int8 s0  acc 0.9273  Se_S 0.132 PPV_S 0.286  Se_V 0.952 PPV_V 0.713  Se_F 0.036  F1_S 0.180
+[16:25:34]   abl_no_irr_fp32 s0  acc 0.9189  Se_S 0.253 PPV_S 0.249  Se_V 0.947 PPV_V 0.783  Se_F 0.567  F1_S 0.251
+[16:25:35]   abl_no_irr_int8 s0  acc 0.9233  Se_S 0.259 PPV_S 0.217  Se_V 0.937 PPV_V 0.912  Se_F 0.539  F1_S 0.236
+[16:26:56]   abl_no_med_fp32 s0  acc 0.9452  Se_S 0.637 PPV_S 0.585  Se_V 0.949 PPV_V 0.793  Se_F 0.526  F1_S 0.610
+[16:26:58]   abl_no_med_int8 s0  acc 0.9531  Se_S 0.627 PPV_S 0.584  Se_V 0.943 PPV_V 0.879  Se_F 0.479  F1_S 0.605
+[16:28:39]   abl_v3_inputs_fp32 s0  acc 0.9189  Se_S 0.284 PPV_S 0.346  Se_V 0.943 PPV_V 0.769  Se_F 0.034  F1_S 0.312
+[16:28:40]   abl_v3_inputs_int8 s0  acc 0.9250  Se_S 0.267 PPV_S 0.334  Se_V 0.931 PPV_V 0.810  Se_F 0.026  F1_S 0.297
+[16:30:18]   abl_no_context_fp32 s0  acc 0.9216  Se_S 0.113 PPV_S 0.209  Se_V 0.876 PPV_V 0.824  Se_F 0.405  F1_S 0.146
+[16:30:19]   abl_no_context_int8 s0  acc 0.9272  Se_S 0.110 PPV_S 0.197  Se_V 0.831 PPV_V 0.892  Se_F 0.387  F1_S 0.141
+[16:31:51]   abl_plain_loss_fp32 s0  acc 0.9430  Se_S 0.128 PPV_S 0.385  Se_V 0.959 PPV_V 0.861  Se_F 0.281  F1_S 0.192
+[16:31:52]   abl_plain_loss_int8 s0  acc 0.9490  Se_S 0.140 PPV_S 0.420  Se_V 0.948 PPV_V 0.934  Se_F 0.263  F1_S 0.210
+[16:33:34]   abl_focal_loss_fp32 s0  acc 0.9223  Se_S 0.204 PPV_S 0.283  Se_V 0.944 PPV_V 0.732  Se_F 0.582  F1_S 0.237
+[16:33:36]   abl_focal_loss_int8 s0  acc 0.9332  Se_S 0.222 PPV_S 0.278  Se_V 0.933 PPV_V 0.867  Se_F 0.500  F1_S 0.247
+[16:34:57]   abl_full_fp32  s1  acc 0.9245  Se_S 0.241 PPV_S 0.293  Se_V 0.943 PPV_V 0.801  Se_F 0.405  F1_S 0.265
+[16:34:58]   abl_full_int8  s1  acc 0.9325  Se_S 0.248 PPV_S 0.306  Se_V 0.938 PPV_V 0.877  Se_F 0.387  F1_S 0.274
+[16:36:17]   abl_raw_beat_fp32 s1  acc 0.9429  Se_S 0.467 PPV_S 0.618  Se_V 0.952 PPV_V 0.848  Se_F 0.026  F1_S 0.532
+[16:36:18]   abl_raw_beat_int8 s1  acc 0.9469  Se_S 0.449 PPV_S 0.591  Se_V 0.947 PPV_V 0.876  Se_F 0.018  F1_S 0.510
+[16:37:36]   abl_no_irr_fp32 s1  acc 0.9281  Se_S 0.263 PPV_S 0.286  Se_V 0.952 PPV_V 0.830  Se_F 0.500  F1_S 0.274
+[16:37:37]   abl_no_irr_int8 s1  acc 0.9344  Se_S 0.292 PPV_S 0.297  Se_V 0.939 PPV_V 0.918  Se_F 0.459  F1_S 0.295
+[16:38:57]   abl_no_med_fp32 s1  acc 0.9227  Se_S 0.225 PPV_S 0.304  Se_V 0.959 PPV_V 0.763  Se_F 0.495  F1_S 0.259
+[16:38:59]   abl_no_med_int8 s1  acc 0.9334  Se_S 0.236 PPV_S 0.335  Se_V 0.956 PPV_V 0.849  Se_F 0.469  F1_S 0.277
+[16:40:19]   abl_v3_inputs_fp32 s1  acc 0.9375  Se_S 0.428 PPV_S 0.521  Se_V 0.938 PPV_V 0.815  Se_F 0.018  F1_S 0.470
+[16:40:20]   abl_v3_inputs_int8 s1  acc 0.9418  Se_S 0.440 PPV_S 0.530  Se_V 0.936 PPV_V 0.832  Se_F 0.023  F1_S 0.481
+[16:41:38]   abl_no_context_fp32 s1  acc 0.9240  Se_S 0.106 PPV_S 0.178  Se_V 0.922 PPV_V 0.821  Se_F 0.335  F1_S 0.133
+[16:41:39]   abl_no_context_int8 s1  acc 0.9288  Se_S 0.096 PPV_S 0.190  Se_V 0.905 PPV_V 0.857  Se_F 0.284  F1_S 0.128
+[16:42:57]   abl_plain_loss_fp32 s1  acc 0.9417  Se_S 0.119 PPV_S 0.345  Se_V 0.960 PPV_V 0.859  Se_F 0.348  F1_S 0.177
+[16:42:58]   abl_plain_loss_int8 s1  acc 0.9472  Se_S 0.114 PPV_S 0.363  Se_V 0.932 PPV_V 0.939  Se_F 0.299  F1_S 0.173
+[16:44:21]   abl_focal_loss_fp32 s1  acc 0.9279  Se_S 0.225 PPV_S 0.302  Se_V 0.947 PPV_V 0.791  Se_F 0.518  F1_S 0.258
+[16:44:22]   abl_focal_loss_int8 s1  acc 0.9384  Se_S 0.275 PPV_S 0.335  Se_V 0.933 PPV_V 0.902  Se_F 0.500  F1_S 0.302
+[16:45:39]   abl_full_fp32  s2  acc 0.9131  Se_S 0.179 PPV_S 0.194  Se_V 0.955 PPV_V 0.731  Se_F 0.546  F1_S 0.186
+[16:45:41]   abl_full_int8  s2  acc 0.9205  Se_S 0.180 PPV_S 0.191  Se_V 0.952 PPV_V 0.805  Se_F 0.490  F1_S 0.185
+[16:46:58]   abl_raw_beat_fp32 s2  acc 0.9197  Se_S 0.223 PPV_S 0.449  Se_V 0.943 PPV_V 0.686  Se_F 0.018  F1_S 0.298
+[16:47:00]   abl_raw_beat_int8 s2  acc 0.9322  Se_S 0.236 PPV_S 0.456  Se_V 0.936 PPV_V 0.770  Se_F 0.015  F1_S 0.311
+[16:48:18]   abl_no_irr_fp32 s2  acc 0.9306  Se_S 0.481 PPV_S 0.398  Se_V 0.950 PPV_V 0.800  Se_F 0.588  F1_S 0.436
+[16:48:19]   abl_no_irr_int8 s2  acc 0.9428  Se_S 0.401 PPV_S 0.426  Se_V 0.947 PPV_V 0.899  Se_F 0.495  F1_S 0.413
+[16:49:37]   abl_no_med_fp32 s2  acc 0.9180  Se_S 0.290 PPV_S 0.294  Se_V 0.933 PPV_V 0.802  Se_F 0.575  F1_S 0.292
+[16:49:38]   abl_no_med_int8 s2  acc 0.9239  Se_S 0.325 PPV_S 0.277  Se_V 0.923 PPV_V 0.904  Se_F 0.469  F1_S 0.299
+[16:50:57]   abl_v3_inputs_fp32 s2  acc 0.9179  Se_S 0.315 PPV_S 0.416  Se_V 0.935 PPV_V 0.831  Se_F 0.026  F1_S 0.358
+[16:50:58]   abl_v3_inputs_int8 s2  acc 0.9177  Se_S 0.326 PPV_S 0.414  Se_V 0.933 PPV_V 0.829  Se_F 0.018  F1_S 0.365
+[16:52:15]   abl_no_context_fp32 s2  acc 0.9172  Se_S 0.118 PPV_S 0.163  Se_V 0.910 PPV_V 0.812  Se_F 0.384  F1_S 0.137
+[16:52:16]   abl_no_context_int8 s2  acc 0.9044  Se_S 0.121 PPV_S 0.137  Se_V 0.888 PPV_V 0.802  Se_F 0.451  F1_S 0.129
+[16:53:34]   abl_plain_loss_fp32 s2  acc 0.9407  Se_S 0.205 PPV_S 0.390  Se_V 0.948 PPV_V 0.854  Se_F 0.371  F1_S 0.269
+[16:53:35]   abl_plain_loss_int8 s2  acc 0.9464  Se_S 0.196 PPV_S 0.422  Se_V 0.936 PPV_V 0.927  Se_F 0.338  F1_S 0.268
+[16:54:56]   abl_focal_loss_fp32 s2  acc 0.9246  Se_S 0.243 PPV_S 0.318  Se_V 0.946 PPV_V 0.750  Se_F 0.567  F1_S 0.275
+[16:54:57]   abl_focal_loss_int8 s2  acc 0.9355  Se_S 0.244 PPV_S 0.300  Se_V 0.942 PPV_V 0.874  Se_F 0.515  F1_S 0.269
+[16:56:14]   abl_full_fp32  s3  acc 0.9265  Se_S 0.276 PPV_S 0.337  Se_V 0.935 PPV_V 0.758  Se_F 0.554  F1_S 0.304
+[16:56:15]   abl_full_int8  s3  acc 0.9405  Se_S 0.267 PPV_S 0.364  Se_V 0.923 PPV_V 0.883  Se_F 0.454  F1_S 0.308
+[16:57:33]   abl_raw_beat_fp32 s3  acc 0.9280  Se_S 0.273 PPV_S 0.393  Se_V 0.942 PPV_V 0.901  Se_F 0.023  F1_S 0.322
+[16:57:34]   abl_raw_beat_int8 s3  acc 0.9338  Se_S 0.304 PPV_S 0.410  Se_V 0.922 PPV_V 0.914  Se_F 0.015  F1_S 0.349
+[16:58:51]   abl_no_irr_fp32 s3  acc 0.9149  Se_S 0.292 PPV_S 0.250  Se_V 0.943 PPV_V 0.768  Se_F 0.546  F1_S 0.269
+[16:58:52]   abl_no_irr_int8 s3  acc 0.9306  Se_S 0.263 PPV_S 0.269  Se_V 0.939 PPV_V 0.888  Se_F 0.464  F1_S 0.266
+[17:00:09]   abl_no_med_fp32 s3  acc 0.9098  Se_S 0.247 PPV_S 0.259  Se_V 0.950 PPV_V 0.694  Se_F 0.536  F1_S 0.253
+[17:00:10]   abl_no_med_int8 s3  acc 0.9301  Se_S 0.282 PPV_S 0.274  Se_V 0.937 PPV_V 0.878  Se_F 0.441  F1_S 0.278
+[17:01:28]   abl_v3_inputs_fp32 s3  acc 0.9228  Se_S 0.669 PPV_S 0.503  Se_V 0.943 PPV_V 0.809  Se_F 0.031  F1_S 0.574
+[17:01:29]   abl_v3_inputs_int8 s3  acc 0.9255  Se_S 0.699 PPV_S 0.508  Se_V 0.934 PPV_V 0.842  Se_F 0.039  F1_S 0.588
+[17:02:46]   abl_no_context_fp32 s3  acc 0.9152  Se_S 0.125 PPV_S 0.182  Se_V 0.856 PPV_V 0.803  Se_F 0.363  F1_S 0.148
+[17:02:47]   abl_no_context_int8 s3  acc 0.9252  Se_S 0.103 PPV_S 0.185  Se_V 0.818 PPV_V 0.886  Se_F 0.343  F1_S 0.133
+[17:04:05]   abl_plain_loss_fp32 s3  acc 0.9425  Se_S 0.192 PPV_S 0.374  Se_V 0.957 PPV_V 0.872  Se_F 0.330  F1_S 0.254
+[17:04:06]   abl_plain_loss_int8 s3  acc 0.9473  Se_S 0.188 PPV_S 0.416  Se_V 0.959 PPV_V 0.920  Se_F 0.291  F1_S 0.259
+[17:05:28]   abl_focal_loss_fp32 s3  acc 0.9248  Se_S 0.276 PPV_S 0.327  Se_V 0.937 PPV_V 0.763  Se_F 0.518  F1_S 0.299
+[17:05:29]   abl_focal_loss_int8 s3  acc 0.9372  Se_S 0.286 PPV_S 0.332  Se_V 0.929 PPV_V 0.892  Se_F 0.461  F1_S 0.307
+[17:06:46]   abl_full_fp32  s4  acc 0.9210  Se_S 0.162 PPV_S 0.221  Se_V 0.946 PPV_V 0.766  Se_F 0.539  F1_S 0.187
+[17:06:47]   abl_full_int8  s4  acc 0.9366  Se_S 0.158 PPV_S 0.236  Se_V 0.933 PPV_V 0.928  Se_F 0.448  F1_S 0.190
+[17:08:04]   abl_raw_beat_fp32 s4  acc 0.9205  Se_S 0.222 PPV_S 0.378  Se_V 0.937 PPV_V 0.781  Se_F 0.064  F1_S 0.280
+[17:08:05]   abl_raw_beat_int8 s4  acc 0.9204  Se_S 0.222 PPV_S 0.386  Se_V 0.939 PPV_V 0.778  Se_F 0.054  F1_S 0.282
+[17:09:22]   abl_no_irr_fp32 s4  acc 0.9141  Se_S 0.191 PPV_S 0.184  Se_V 0.958 PPV_V 0.786  Se_F 0.482  F1_S 0.187
+[17:09:23]   abl_no_irr_int8 s4  acc 0.9276  Se_S 0.205 PPV_S 0.205  Se_V 0.943 PPV_V 0.933  Se_F 0.407  F1_S 0.205
+[17:10:41]   abl_no_med_fp32 s4  acc 0.9237  Se_S 0.370 PPV_S 0.372  Se_V 0.946 PPV_V 0.740  Se_F 0.629  F1_S 0.371
+[17:10:42]   abl_no_med_int8 s4  acc 0.9389  Se_S 0.362 PPV_S 0.369  Se_V 0.934 PPV_V 0.898  Se_F 0.536  F1_S 0.365
+[17:11:59]   abl_v3_inputs_fp32 s4  acc 0.9128  Se_S 0.232 PPV_S 0.241  Se_V 0.945 PPV_V 0.736  Se_F 0.018  F1_S 0.237
+[17:12:00]   abl_v3_inputs_int8 s4  acc 0.9010  Se_S 0.216 PPV_S 0.235  Se_V 0.945 PPV_V 0.710  Se_F 0.023  F1_S 0.225
+[17:13:17]   abl_no_context_fp32 s4  acc 0.9168  Se_S 0.121 PPV_S 0.153  Se_V 0.909 PPV_V 0.822  Se_F 0.374  F1_S 0.135
+[17:13:18]   abl_no_context_int8 s4  acc 0.9303  Se_S 0.087 PPV_S 0.196  Se_V 0.833 PPV_V 0.891  Se_F 0.335  F1_S 0.120
+[17:14:36]   abl_plain_loss_fp32 s4  acc 0.9372  Se_S 0.118 PPV_S 0.269  Se_V 0.946 PPV_V 0.870  Se_F 0.420  F1_S 0.164
+[17:14:37]   abl_plain_loss_int8 s4  acc 0.9417  Se_S 0.124 PPV_S 0.276  Se_V 0.940 PPV_V 0.933  Se_F 0.353  F1_S 0.171
+[17:15:59]   abl_focal_loss_fp32 s4  acc 0.9141  Se_S 0.200 PPV_S 0.234  Se_V 0.940 PPV_V 0.713  Se_F 0.590  F1_S 0.216
+[17:16:00]   abl_focal_loss_int8 s4  acc 0.9289  Se_S 0.223 PPV_S 0.253  Se_V 0.932 PPV_V 0.846  Se_F 0.531  F1_S 0.237
+[17:16:00] done
+[17:16:00] 
+                      acc        Se_S       PPV_S        F1_S        Se_V       PPV_V        F1_V        Se_F       macroF1_SV      
+                     mean   std  mean   std  mean   std  mean   std  mean   std  mean   std  mean   std  mean   std       mean   std
+model                                                                                                                               
+abl_full_fp32       0.923 0.007 0.237 0.069 0.289 0.084 0.260 0.075 0.948 0.011 0.764 0.025 0.846 0.014 0.496 0.070      0.553 0.041
+abl_full_int8       0.934 0.008 0.238 0.072 0.300 0.088 0.265 0.078 0.938 0.011 0.877 0.045 0.906 0.022 0.442 0.038      0.585 0.044
+abl_raw_beat_fp32   0.928 0.009 0.264 0.124 0.424 0.124 0.323 0.129 0.945 0.006 0.788 0.088 0.857 0.052 0.036 0.019      0.590 0.082
+abl_raw_beat_int8   0.932 0.010 0.269 0.118 0.426 0.112 0.327 0.120 0.939 0.012 0.810 0.083 0.868 0.044 0.028 0.017      0.597 0.080
+abl_no_irr_fp32     0.921 0.008 0.296 0.110 0.273 0.079 0.283 0.092 0.950 0.006 0.793 0.023 0.864 0.015 0.537 0.045      0.574 0.048
+abl_no_irr_int8     0.932 0.007 0.284 0.072 0.283 0.088 0.283 0.080 0.941 0.004 0.910 0.017 0.925 0.009 0.473 0.048      0.604 0.039
+abl_no_med_fp32     0.924 0.013 0.354 0.168 0.363 0.131 0.357 0.149 0.947 0.009 0.759 0.044 0.842 0.026 0.552 0.052      0.599 0.082
+abl_no_med_int8     0.936 0.011 0.366 0.153 0.368 0.127 0.365 0.139 0.938 0.012 0.882 0.021 0.909 0.006 0.479 0.035      0.637 0.070
+abl_v3_inputs_fp32  0.922 0.009 0.386 0.174 0.405 0.116 0.390 0.133 0.941 0.004 0.792 0.039 0.860 0.022 0.025 0.007      0.625 0.075
+abl_v3_inputs_int8  0.922 0.015 0.390 0.192 0.404 0.123 0.391 0.145 0.936 0.005 0.805 0.054 0.864 0.031 0.026 0.008      0.628 0.085
+abl_no_context_fp32 0.919 0.004 0.117 0.007 0.177 0.021 0.140 0.007 0.895 0.028 0.816 0.009 0.854 0.016 0.372 0.026      0.497 0.005
+abl_no_context_int8 0.923 0.011 0.104 0.013 0.181 0.025 0.130 0.008 0.855 0.039 0.866 0.038 0.859 0.014 0.360 0.063      0.495 0.008
+abl_plain_loss_fp32 0.941 0.002 0.152 0.042 0.353 0.050 0.211 0.047 0.954 0.007 0.863 0.008 0.906 0.005 0.350 0.051      0.559 0.023
+abl_plain_loss_int8 0.946 0.003 0.153 0.038 0.379 0.063 0.216 0.046 0.943 0.011 0.931 0.007 0.937 0.004 0.309 0.036      0.577 0.023
+abl_focal_loss_fp32 0.923 0.005 0.230 0.031 0.293 0.037 0.257 0.032 0.943 0.004 0.750 0.030 0.835 0.019 0.555 0.035      0.546 0.023
+abl_focal_loss_int8 0.935 0.004 0.250 0.029 0.300 0.035 0.272 0.032 0.934 0.005 0.876 0.022 0.904 0.012 0.502 0.026      0.588 0.021

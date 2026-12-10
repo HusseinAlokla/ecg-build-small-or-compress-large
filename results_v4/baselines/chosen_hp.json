@@ -1,0 +1,58 @@
+{
+ "lda": {
+  "hp": {},
+  "cv": []
+ },
+ "logreg": {
+  "hp": {},
+  "cv": []
+ },
+ "rf": {
+  "hp": {
+   "max_depth": 10,
+   "min_samples_leaf": 5
+  },
+  "cv": [
+   [
+    "{'max_depth': 10, 'min_samples_leaf': 5}",
+    0.625
+   ],
+   [
+    "{'max_depth': 10, 'min_samples_leaf': 20}",
+    0.5883
+   ],
+   [
+    "{'max_depth': 16, 'min_samples_leaf': 5}",
+    0.6121
+   ],
+   [
+    "{'max_depth': 16, 'min_samples_leaf': 20}",
+    0.5856
+   ]
+  ]
+ },
+ "gbm": {
+  "hp": {
+   "max_leaf_nodes": 15,
+   "learning_rate": 0.05
+  },
+  "cv": [
+   [
+    "{'max_leaf_nodes': 15, 'learning_rate': 0.05}",
+    0.6917
+   ],
+   [
+    "{'max_leaf_nodes': 15, 'learning_rate': 0.1}",
+    0.6744
+   ],
+   [
+    "{'max_leaf_nodes': 31, 'learning_rate': 0.05}",
+    0.666
+   ],
+   [
+    "{'max_leaf_nodes': 31, 'learning_rate': 0.1}",
+    0.6838
+   ]
+  ]
+ }
+}

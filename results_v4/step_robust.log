@@ -1,0 +1,114 @@
+s0 detected  ref_fp32       Se_S 0.245 PPV_S 0.323 Se_V 0.931
+s0 detected  ref_ptq8       Se_S 0.220 PPV_S 0.328 Se_V 0.930
+s0 detected  ref_qat8       Se_S 0.237 PPV_S 0.314 Se_V 0.928
+s0 detected  pruned_fp32    Se_S 0.238 PPV_S 0.315 Se_V 0.929
+s0 detected  pruned_int8    Se_S 0.226 PPV_S 0.312 Se_V 0.926
+s0 detected  distill_fp32   Se_S 0.244 PPV_S 0.352 Se_V 0.932
+s0 detected  distill_int8   Se_S 0.241 PPV_S 0.322 Se_V 0.922
+s0 detected  proposed_fp32  Se_S 0.278 PPV_S 0.364 Se_V 0.953
+s0 detected  proposed_int8  Se_S 0.257 PPV_S 0.348 Se_V 0.948
+s0 calib-bal ref_ptq8       Se_S 0.230 PPV_S 0.327 Se_V 0.921
+s0 calib-bal pruned_int8    Se_S 0.243 PPV_S 0.338 Se_V 0.922
+s0 calib-bal distill_int8   Se_S 0.256 PPV_S 0.353 Se_V 0.917
+s0 calib-bal proposed_int8  Se_S 0.265 PPV_S 0.384 Se_V 0.949
+s0 integer   ref_ptq8       agreement 0.9943  Se_S 0.232
+s0 integer   pruned_int8    agreement 0.9946  Se_S 0.237
+s0 integer   distill_int8   agreement 0.9964  Se_S 0.261
+s0 integer   proposed_int8  agreement 0.9951  Se_S 0.284
+s0 integer   ref_qat8       agreement 0.9928  Se_S 0.255
+s1 detected  ref_fp32       Se_S 0.137 PPV_S 0.151 Se_V 0.925
+s1 detected  ref_ptq8       Se_S 0.138 PPV_S 0.148 Se_V 0.923
+s1 detected  ref_qat8       Se_S 0.132 PPV_S 0.155 Se_V 0.922
+s1 detected  pruned_fp32    Se_S 0.202 PPV_S 0.203 Se_V 0.922
+s1 detected  pruned_int8    Se_S 0.190 PPV_S 0.197 Se_V 0.922
+s1 detected  distill_fp32   Se_S 0.173 PPV_S 0.203 Se_V 0.935
+s1 detected  distill_int8   Se_S 0.214 PPV_S 0.235 Se_V 0.928
+s1 detected  proposed_fp32  Se_S 0.199 PPV_S 0.268 Se_V 0.955
+s1 detected  proposed_int8  Se_S 0.241 PPV_S 0.300 Se_V 0.935
+s1 calib-bal ref_ptq8       Se_S 0.138 PPV_S 0.151 Se_V 0.917
+s1 calib-bal pruned_int8    Se_S 0.192 PPV_S 0.193 Se_V 0.915
+s1 calib-bal distill_int8   Se_S 0.204 PPV_S 0.234 Se_V 0.923
+s1 calib-bal proposed_int8  Se_S 0.228 PPV_S 0.308 Se_V 0.942
+s1 integer   ref_ptq8       agreement 0.9952  Se_S 0.143
+s1 integer   pruned_int8    agreement 0.9954  Se_S 0.199
+s1 integer   distill_int8   agreement 0.9956  Se_S 0.221
+s1 integer   proposed_int8  agreement 0.9973  Se_S 0.255
+s1 integer   ref_qat8       agreement 0.9945  Se_S 0.145
+s2 detected  ref_fp32       Se_S 0.282 PPV_S 0.314 Se_V 0.930
+s2 detected  ref_ptq8       Se_S 0.246 PPV_S 0.317 Se_V 0.927
+s2 detected  ref_qat8       Se_S 0.269 PPV_S 0.316 Se_V 0.931
+s2 detected  pruned_fp32    Se_S 0.219 PPV_S 0.253 Se_V 0.930
+s2 detected  pruned_int8    Se_S 0.194 PPV_S 0.259 Se_V 0.929
+s2 detected  distill_fp32   Se_S 0.233 PPV_S 0.372 Se_V 0.938
+s2 detected  distill_int8   Se_S 0.192 PPV_S 0.386 Se_V 0.938
+s2 detected  proposed_fp32  Se_S 0.169 PPV_S 0.218 Se_V 0.949
+s2 detected  proposed_int8  Se_S 0.152 PPV_S 0.243 Se_V 0.933
+s2 calib-bal ref_ptq8       Se_S 0.271 PPV_S 0.343 Se_V 0.921
+s2 calib-bal pruned_int8    Se_S 0.219 PPV_S 0.277 Se_V 0.924
+s2 calib-bal distill_int8   Se_S 0.226 PPV_S 0.395 Se_V 0.931
+s2 calib-bal proposed_int8  Se_S 0.184 PPV_S 0.262 Se_V 0.946
+s2 integer   ref_ptq8       agreement 0.9949  Se_S 0.264
+s2 integer   pruned_int8    agreement 0.9937  Se_S 0.209
+s2 integer   distill_int8   agreement 0.9959  Se_S 0.215
+s2 integer   proposed_int8  agreement 0.9971  Se_S 0.174
+s2 integer   ref_qat8       agreement 0.9926  Se_S 0.285
+s3 detected  ref_fp32       Se_S 0.260 PPV_S 0.340 Se_V 0.930
+s3 detected  ref_ptq8       Se_S 0.238 PPV_S 0.370 Se_V 0.929
+s3 detected  ref_qat8       Se_S 0.253 PPV_S 0.345 Se_V 0.931
+s3 detected  pruned_fp32    Se_S 0.264 PPV_S 0.335 Se_V 0.933
+s3 detected  pruned_int8    Se_S 0.237 PPV_S 0.373 Se_V 0.934
+s3 detected  distill_fp32   Se_S 0.275 PPV_S 0.353 Se_V 0.934
+s3 detected  distill_int8   Se_S 0.249 PPV_S 0.353 Se_V 0.928
+s3 detected  proposed_fp32  Se_S 0.264 PPV_S 0.323 Se_V 0.939
+s3 detected  proposed_int8  Se_S 0.242 PPV_S 0.331 Se_V 0.932
+s3 calib-bal ref_ptq8       Se_S 0.246 PPV_S 0.384 Se_V 0.925
+s3 calib-bal pruned_int8    Se_S 0.245 PPV_S 0.385 Se_V 0.932
+s3 calib-bal distill_int8   Se_S 0.259 PPV_S 0.368 Se_V 0.924
+s3 calib-bal proposed_int8  Se_S 0.259 PPV_S 0.345 Se_V 0.931
+s3 integer   ref_ptq8       agreement 0.9961  Se_S 0.250
+s3 integer   pruned_int8    agreement 0.9962  Se_S 0.245
+s3 integer   distill_int8   agreement 0.9975  Se_S 0.266
+s3 integer   proposed_int8  agreement 0.9964  Se_S 0.257
+s3 integer   ref_qat8       agreement 0.9942  Se_S 0.260
+s4 detected  ref_fp32       Se_S 0.296 PPV_S 0.314 Se_V 0.930
+s4 detected  ref_ptq8       Se_S 0.288 PPV_S 0.313 Se_V 0.926
+s4 detected  ref_qat8       Se_S 0.316 PPV_S 0.324 Se_V 0.929
+s4 detected  pruned_fp32    Se_S 0.336 PPV_S 0.324 Se_V 0.928
+s4 detected  pruned_int8    Se_S 0.332 PPV_S 0.321 Se_V 0.926
+s4 detected  distill_fp32   Se_S 0.277 PPV_S 0.328 Se_V 0.936
+s4 detected  distill_int8   Se_S 0.279 PPV_S 0.330 Se_V 0.933
+s4 detected  proposed_fp32  Se_S 0.151 PPV_S 0.220 Se_V 0.944
+s4 detected  proposed_int8  Se_S 0.150 PPV_S 0.226 Se_V 0.938
+s4 calib-bal ref_ptq8       Se_S 0.300 PPV_S 0.326 Se_V 0.921
+s4 calib-bal pruned_int8    Se_S 0.343 PPV_S 0.334 Se_V 0.923
+s4 calib-bal distill_int8   Se_S 0.286 PPV_S 0.339 Se_V 0.931
+s4 calib-bal proposed_int8  Se_S 0.209 PPV_S 0.224 Se_V 0.933
+s4 integer   ref_ptq8       agreement 0.9920  Se_S 0.294
+s4 integer   pruned_int8    agreement 0.9937  Se_S 0.342
+s4 integer   distill_int8   agreement 0.9952  Se_S 0.279
+s4 integer   proposed_int8  agreement 0.9943  Se_S 0.167
+s4 integer   ref_qat8       agreement 0.9854  Se_S 0.322
+                              acc_mean  Se_S_mean  PPV_S_mean  F1_S_mean  Se_V_mean  PPV_V_mean  F1_V_mean  agreement_with_simulated_mean
+check          model                                                                                                                     
+calib_balanced distill_int8     0.9324     0.2462      0.3378     0.2833     0.9252      0.8830     0.9034                            NaN
+               proposed_int8    0.9342     0.2288      0.3047     0.2607     0.9404      0.8719     0.9044                            NaN
+               pruned_int8      0.9139     0.2486      0.3055     0.2717     0.9231      0.7337     0.8169                            NaN
+               ref_ptq8         0.9108     0.2368      0.3063     0.2658     0.9210      0.7005     0.7946                            NaN
+calib_natural  distill_int8     0.9306     0.2502      0.3442     0.2876     0.9264      0.8717     0.8978                            NaN
+               proposed_int8    0.9362     0.2296      0.3111     0.2640     0.9400      0.8753     0.9060                            NaN
+               pruned_int8      0.9134     0.2478      0.3071     0.2722     0.9239      0.7220     0.8102                            NaN
+               ref_ptq8         0.9083     0.2375      0.3094     0.2675     0.9222      0.6803     0.7816                            NaN
+detected_peaks distill_fp32     0.9075     0.2404      0.3213     0.2741     0.9352      0.6433     0.7615                            NaN
+               distill_int8     0.9302     0.2352      0.3252     0.2702     0.9296      0.8510     0.8882                            NaN
+               proposed_fp32    0.9242     0.2121      0.2784     0.2406     0.9480      0.7488     0.8363                            NaN
+               proposed_int8    0.9369     0.2083      0.2895     0.2419     0.9374      0.8793     0.9069                            NaN
+               pruned_fp32      0.9001     0.2520      0.2861     0.2669     0.9284      0.6167     0.7404                            NaN
+               pruned_int8      0.9117     0.2359      0.2923     0.2587     0.9273      0.6999     0.7971                            NaN
+               ref_fp32         0.8890     0.2439      0.2883     0.2637     0.9290      0.5523     0.6909                            NaN
+               ref_ptq8         0.9061     0.2261      0.2953     0.2547     0.9271      0.6574     0.7677                            NaN
+               ref_qat8         0.8997     0.2413      0.2906     0.2630     0.9284      0.6096     0.7348                            NaN
+integer_only   distill_int8     0.9292     0.2486      0.3455     0.2868     0.9272      0.8531     0.8881                         0.9961
+               proposed_int8    0.9356     0.2272      0.3088     0.2615     0.9415      0.8680     0.9027                         0.9960
+               pruned_int8      0.9132     0.2464      0.3061     0.2709     0.9235      0.7210     0.8094                         0.9947
+               ref_ptq8         0.9079     0.2367      0.3096     0.2670     0.9218      0.6765     0.7789                         0.9945
+               ref_qat8         0.9026     0.2536      0.3041     0.2758     0.9254      0.6358     0.7527                         0.9919

@@ -1,0 +1,13 @@
+AF windows DS1: 4979 (379 AF)  train acc 0.991
+                    AF_win_Se_mean  AF_win_PPV_mean  AF_episode_Se_mean  AF_episodes_mean  AF_FA_per_h_mean  Sburden_MAE_per_h_mean  Sburden_flag_acc_mean  VT_run_Se_mean  VT_runs_mean  VT_false_runs_per_h_mean
+model                                                                                                                                                                                                             
+oracle_true_labels           0.729            0.863               1.000              15.0             0.363                   0.000                  1.000            1.00          20.0                     0.000
+distill_fp32                 0.394            0.772               0.827              15.0             0.707                 176.238                  0.709            0.79          20.0                     5.655
+distill_int8                 0.655            0.853               0.867              15.0             0.634                 176.202                  0.691            0.79          20.0                     0.580
+proposed_fp32                0.594            0.801               0.880              15.0             0.526                 185.971                  0.736            0.86          20.0                     3.353
+proposed_int8                0.676            0.817               0.893              15.0             0.580                 181.730                  0.718            0.83          20.0                     0.979
+pruned_fp32                  0.247            0.672               0.760              15.0             0.653                 191.246                  0.673            0.72          20.0                     6.000
+pruned_int8                  0.429            0.760               0.840              15.0             0.689                 187.530                  0.664            0.71          20.0                     2.302
+ref_fp32                     0.172            0.667               0.707              15.0             0.508                 188.618                  0.664            0.70          20.0                     9.697
+ref_ptq8                     0.374            0.777               0.827              15.0             0.526                 183.923                  0.691            0.69          20.0                     3.299
+ref_qat8                     0.274            0.751               0.813              15.0             0.508                 185.935                  0.664            0.72          20.0                     5.311
